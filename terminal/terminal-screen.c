@@ -17,6 +17,7 @@
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
 
+#include <paths.h>
 #include <stdlib.h>
 #include <sys/wait.h>
 #ifdef HAVE_MEMORY_H
@@ -750,7 +751,7 @@ terminal_screen_get_child_command (TerminalScreen *screen,
   gboolean run_custom_command;
   guint i;
   const gchar *shells[] = {
-    "/bin/sh",
+    _PATH_BSHELL,
     "/bin/bash", "/usr/bin/bash",
     "/bin/dash", "/usr/bin/dash",
     "/bin/zsh", "/usr/bin/zsh",
