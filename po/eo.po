@@ -1,1247 +1,1836 @@
 # SOME DESCRIPTIVE TITLE.
-# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
-# This file is distributed under the same license as the PACKAGE package.
+# Copyright (C) YEAR Xfce
+# This file is distributed under the same license as the xfce-apps.xfce4-terminal package.
 # 
 # Translators:
 # Antono Vasiljev <antono.vasiljev@gmail.com>, 2006
+# Iris Ilexiris <iris.ilexiris@gmail.com>, 2017
 # Jarbas Araujo Jr <jarbasaraujojr@yahoo.com.br>, 2006
-# Robin van der Vliet <info@robinvandervliet.nl>, 2016
+# Robin van der Vliet <info@robinvandervliet.com>, 2016
+# Robin van der Vliet <info@robinvandervliet.com>, 2016
 # Sylvain Vedrenne <gnu_sylvain@xfce.org>, 2007
+# Warut Bunprasert <warut.b@disroot.org>, 2025
 msgid ""
 msgstr ""
 "Project-Id-Version: Xfce Apps\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2013-12-27 00:31+0100\n"
-"PO-Revision-Date: 2016-04-20 14:15+0000\n"
-"Last-Translator: Robin van der Vliet <info@robinvandervliet.nl>\n"
-"Language-Team: Esperanto (http://www.transifex.com/xfce/xfce-apps/language/eo/)\n"
+"Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
+"POT-Creation-Date: 2026-11-11 00:57+0100\n"
+"PO-Revision-Date: 2013-07-03 18:42+0000\n"
+"Last-Translator: Warut Bunprasert <warut.b@disroot.org>, 2025\n"
+"Language-Team: Esperanto (http://app.transifex.com/xfce/xfce-apps/language/eo/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: eo\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: ../colorschemes/black-on-white.theme.in.h:1
+#: colorschemes/black-on-white.desktop.in:3
 msgid "Black on White"
-msgstr ""
+msgstr "Nigro sur blanko"
 
-#: ../colorschemes/dark-pastels.theme.in.h:1
+#: colorschemes/dark-pastels.desktop.in:3
 msgid "Dark Pastels"
-msgstr ""
+msgstr "Malhelaj paŝteloj"
 
-#: ../colorschemes/green-on-black.theme.in.h:1
+#: colorschemes/green-on-black.desktop.in:3
 msgid "Green on Black"
-msgstr ""
+msgstr "Verdo sur nigro"
 
-#: ../colorschemes/solarized-dark.theme.in.h:1
+#: colorschemes/solarized-dark.desktop.in:3
 msgid "Solarized (dark)"
-msgstr ""
+msgstr "Solarized (malhela)"
 
-#: ../colorschemes/solarized-light.theme.in.h:1
+#: colorschemes/solarized-light.desktop.in:3
 msgid "Solarized (light)"
-msgstr ""
+msgstr "Solarized (hela)"
 
-#: ../colorschemes/tango.theme.in.h:1
+#: colorschemes/tango.desktop.in:3
 msgid "Tango"
-msgstr ""
+msgstr "Tango"
 
-#: ../colorschemes/white-on-black.theme.in.h:1
+#: colorschemes/white-on-black.desktop.in:3
 msgid "White on Black"
-msgstr ""
+msgstr "Blanko sur nigro"
 
-#: ../colorschemes/xterm.theme.in.h:1
+#: colorschemes/xterm.desktop.in:3
 msgid "XTerm"
-msgstr ""
+msgstr "XTerm"
 
-#: ../terminal/main.c:104
+#: terminal/main.c:109
 msgid "Usage:"
 msgstr "Uzado:"
 
-#: ../terminal/main.c:104
+#: terminal/main.c:109
 msgid "OPTION"
 msgstr "OPCIO"
 
-#: ../terminal/main.c:109
+#: terminal/main.c:114
 msgid "General Options"
-msgstr ""
+msgstr "Ĝeneralaj opcioj"
 
 #. parameter of --default-display
 #. parameter of --display
-#: ../terminal/main.c:111 ../terminal/main.c:137
+#: terminal/main.c:116 terminal/main.c:153
 msgid "display"
-msgstr ""
+msgstr "ekrano"
 
 #. parameter of --default-working-directory
 #. parameter of --working-directory
-#: ../terminal/main.c:113 ../terminal/main.c:128
+#: terminal/main.c:118 terminal/main.c:139
 msgid "directory"
 msgstr "dosierujo"
 
-#: ../terminal/main.c:117
+#: terminal/main.c:122
 msgid "Window or Tab Separators"
-msgstr ""
+msgstr "Apartigiloj de fenestroj aŭ langetoj"
 
-#: ../terminal/main.c:122
+#: terminal/main.c:129
 msgid "Tab Options"
-msgstr ""
+msgstr "Opcioj de langetoj"
 
 #. parameter of --command
-#: ../terminal/main.c:124
+#: terminal/main.c:131
 msgid "command"
 msgstr "komando"
 
 #. parameter of --title
-#: ../terminal/main.c:126
+#. parameter of --initial-title
+#: terminal/main.c:133 terminal/main.c:137
 msgid "title"
 msgstr "titolo"
 
-#: ../terminal/main.c:135
+#. parameter of --dynamic-title-mode
+#: terminal/main.c:135
+msgid "mode"
+msgstr "reĝimo"
+
+#. parameter of --color-text
+#. parameter of --color-bg
+#: terminal/main.c:141 terminal/main.c:143
+msgid "color"
+msgstr "koloro"
+
+#: terminal/main.c:151
 msgid "Window Options"
-msgstr ""
+msgstr "Opcioj de fenestroj"
 
 #. parameter of --geometry
-#: ../terminal/main.c:139
+#: terminal/main.c:155
 msgid "geometry"
-msgstr ""
+msgstr "geometrio"
 
 #. parameter of --role
-#: ../terminal/main.c:141
+#: terminal/main.c:157
 msgid "role"
-msgstr ""
+msgstr "rolo"
 
 #. parameter of --startup-id
-#: ../terminal/main.c:143
+#: terminal/main.c:159
 msgid "string"
-msgstr ""
+msgstr "ĉeno"
 
 #. parameter of --icon
-#: ../terminal/main.c:145
+#: terminal/main.c:161
 msgid "icon"
-msgstr ""
+msgstr "bildsimbolo"
 
-#: ../terminal/main.c:147
+#. parameter of --font
+#: terminal/main.c:163
+msgid "font"
+msgstr "tiparo"
+
+#. parameter of --zoom
+#: terminal/main.c:165
+msgid "zoom"
+msgstr "zomo"
+
+#. parameter of --class
+#: terminal/main.c:167
+msgid "class"
+msgstr "klaso"
+
+#: terminal/main.c:169
 #, c-format
 msgid "See the %s man page for full explanation of the options above."
-msgstr ""
+msgstr "Vidu la manpaĝon de %s por plena klarigo de la supraj opcioj."
 
-#: ../terminal/main.c:180 ../xfce4-terminal.desktop.in.h:1
+#: terminal/main.c:212 xfce4-terminal.desktop.in:4
 msgid "Xfce Terminal"
 msgstr "Xfce-terminalo"
 
-#: ../terminal/main.c:196
+#: terminal/main.c:234
 msgid "The Xfce development team. All rights reserved."
-msgstr ""
+msgstr "La programada skipo de Xfce. Ĉiuj rajtoj rezervitaj."
 
-#: ../terminal/main.c:197
-msgid "Written by Benedikt Meurer <benny@xfce.org>"
-msgstr "Skribita de Benedikt MEURER <benny@xfce.org>"
+#: terminal/main.c:235
+msgid "Written by Benedikt Meurer <benny@xfce.org>,"
+msgstr "Verkita de Benedikt Meurer <benny@xfce.org>,"
 
-#: ../terminal/main.c:198
-msgid "and Nick Schermer <nick@xfce.org>."
-msgstr "kaj Nick SCHERMER <nick@xfce.org>."
+#: terminal/main.c:236
+msgid "Nick Schermer <nick@xfce.org>,"
+msgstr "Nick Schermer <nick@xfce.org>,"
 
-#: ../terminal/main.c:199
+#: terminal/main.c:237
+msgid "Igor Zakharov <f2404@yandex.ru>,"
+msgstr "Igor Zakharov <f2404@yandex.ru>,"
+
+#: terminal/main.c:238
+msgid "Sergios - Anestis Kefalidis <sergioskefalidis@gmail.com>."
+msgstr "Sergios - Anestis Kefalidis <sergioskefalidis@gmail.com>."
+
+#: terminal/main.c:239
 #, c-format
 msgid "Please report bugs to <%s>."
-msgstr ""
+msgstr "Bonvolu denunci cimojn al <%s>."
 
-#: ../terminal/main.c:304
-#, c-format
-msgid "Unable to register terminal service: %s\n"
-msgstr "Ne eblas registri servicon de terminalo: %s\n"
-
-#: ../terminal/terminal-app.c:738
-#, c-format
-msgid "Invalid geometry string \"%s\"\n"
-msgstr "Nevalida geometria ĉeno \"%s\"\n"
-
-#: ../terminal/terminal-encoding-action.c:70
+#: terminal/terminal-encoding-action.c:66
 msgid "Western European"
-msgstr ""
+msgstr "Okcidenteŭropa"
 
-#: ../terminal/terminal-encoding-action.c:71
+#: terminal/terminal-encoding-action.c:67
 msgid "Central European"
-msgstr ""
+msgstr "Mezeŭropa"
 
-#: ../terminal/terminal-encoding-action.c:72
+#: terminal/terminal-encoding-action.c:68
 msgid "Baltic"
 msgstr "Balta"
 
-#: ../terminal/terminal-encoding-action.c:73
+#: terminal/terminal-encoding-action.c:69
 msgid "South-Eastern Europe"
-msgstr ""
+msgstr "Sudorienteŭropa"
 
-#: ../terminal/terminal-encoding-action.c:74
+#: terminal/terminal-encoding-action.c:70
 msgid "Turkish"
 msgstr "Turka"
 
-#: ../terminal/terminal-encoding-action.c:75
+#: terminal/terminal-encoding-action.c:71
 msgid "Cyrillic"
 msgstr "Cirila"
 
-#: ../terminal/terminal-encoding-action.c:76
+#: terminal/terminal-encoding-action.c:72
 msgid "Chinese Traditional"
 msgstr "Ĉina tradicia"
 
-#: ../terminal/terminal-encoding-action.c:77
+#: terminal/terminal-encoding-action.c:73
 msgid "Chinese Simplified"
 msgstr "Ĉina simpligita"
 
-#: ../terminal/terminal-encoding-action.c:78
+#: terminal/terminal-encoding-action.c:74
 msgid "Korean"
 msgstr "Korea"
 
-#: ../terminal/terminal-encoding-action.c:79
+#: terminal/terminal-encoding-action.c:75
 msgid "Japanese"
 msgstr "Japana"
 
-#: ../terminal/terminal-encoding-action.c:80
+#: terminal/terminal-encoding-action.c:76
 msgid "Greek"
 msgstr "Greka"
 
-#: ../terminal/terminal-encoding-action.c:81
+#: terminal/terminal-encoding-action.c:77
 msgid "Arabic"
 msgstr "Araba"
 
-#: ../terminal/terminal-encoding-action.c:82
+#: terminal/terminal-encoding-action.c:78
 msgid "Hebrew"
 msgstr "Hebrea"
 
-#: ../terminal/terminal-encoding-action.c:83
+#: terminal/terminal-encoding-action.c:79
 msgid "Thai"
 msgstr "Taja"
 
-#: ../terminal/terminal-encoding-action.c:84
+#: terminal/terminal-encoding-action.c:80
 msgid "Vietnamese"
 msgstr "Vjetnama"
 
-#: ../terminal/terminal-encoding-action.c:85
+#: terminal/terminal-encoding-action.c:81
+msgid "Nordic"
+msgstr "Nordia"
+
+#: terminal/terminal-encoding-action.c:82
+msgid "Celtic"
+msgstr "Kelta"
+
+#: terminal/terminal-encoding-action.c:83
+msgid "Romanian"
+msgstr "Rumana"
+
+#: terminal/terminal-encoding-action.c:84
+msgid "Armenian"
+msgstr "Armena"
+
+#: terminal/terminal-encoding-action.c:85
+msgid "Georgian"
+msgstr "Kartvela"
+
+#: terminal/terminal-encoding-action.c:86
 msgid "Unicode"
 msgstr "Unikodo"
 
-#: ../terminal/terminal-encoding-action.c:86
+#: terminal/terminal-encoding-action.c:87
 msgid "Other"
 msgstr "Alia"
 
 #. action to reset to the default
-#: ../terminal/terminal-encoding-action.c:254
-#: ../terminal/terminal-encoding-action.c:385
+#: terminal/terminal-encoding-action.c:269
+#: terminal/terminal-encoding-action.c:393
 #, c-format
 msgid "Default (%s)"
 msgstr "Defaŭlta (%s)"
 
-#: ../terminal/terminal-gdbus.c:104
+#: terminal/terminal-gdbus.c:102
 msgid "User id mismatch"
-msgstr "Neĝusta uzanta identigo"
+msgstr "Uzantaj identigiloj ne kongruas"
 
-#: ../terminal/terminal-gdbus.c:110
+#: terminal/terminal-gdbus.c:108
 msgid "Display mismatch"
-msgstr ""
+msgstr "Ekranoj ne kongruas"
 
-#: ../terminal/terminal-options.c:212
-#, c-format
+#: terminal/terminal-options.c:247
 msgid ""
 "Option \"--default-display\" requires specifying the default X display as "
 "its parameter"
-msgstr "Opcio \"--default-display\" necesas defaŭltan X-an ekranblokon kiel parametro "
+msgstr "La opcio \"--default-display\" postulas la defaŭltan X-ekranon kiel parametron"
 
-#: ../terminal/terminal-options.c:228
-#, c-format
+#: terminal/terminal-options.c:263
 msgid ""
 "Option \"--default-working-directory\" requires specifying the default "
 "working directory as its parameter"
-msgstr "Opcio \"--default-working-directory\" necesas defaŭltan labordosierujonkiel parametro"
+msgstr "La opcio \"--default-working-directory\" postulas la defaŭltan labordosierujon kiel parametron"
 
-#: ../terminal/terminal-options.c:245
-#, c-format
+#: terminal/terminal-options.c:280
 msgid ""
 "Option \"--execute/-x\" requires specifying the command to run on the rest "
-"of the command line"
-msgstr "Opcio \"--execute/-x\" necesas komandon lanĉendan ĉe la fino de lakomandlinio"
+"of the command line separated from \"--execute/-x\""
+msgstr "La opcio \"--execute/-x\" postulas specifi la lanĉotan komandon en la resto de la komandlinio, apartigite de \"--execute/-x\""
 
-#: ../terminal/terminal-options.c:262
-#, c-format
+#: terminal/terminal-options.c:298
 msgid ""
 "Option \"--command/-e\" requires specifying the command to run as its "
 "parameter"
-msgstr "Opcio \"--command/-e\" necesas komandon lanĉendan kiel parametro "
+msgstr "La opcio \"--command/-e\" postulas la lanĉotan komandon kiel parametron"
 
-#: ../terminal/terminal-options.c:279
-#, c-format
+#: terminal/terminal-options.c:314
 msgid ""
 "Option \"--working-directory\" requires specifying the working directory as "
 "its parameter"
-msgstr "Opcio \"--working-directory\" necesas labordosierujon kie parametro "
+msgstr "La opcio \"--working-directory\" postulas la labordosierujon kiel parametron"
 
-#: ../terminal/terminal-options.c:294
-#, c-format
+#: terminal/terminal-options.c:329
 msgid "Option \"--title/-T\" requires specifying the title as its parameter"
-msgstr "Opcio \"--title/-T\" necesas titolon kiel parametro "
+msgstr "La opcio \"--title/-T\" postulas la titolon kiel parametron"
 
-#: ../terminal/terminal-options.c:313
-#, c-format
-msgid "Option \"--display\" requires specifying the X display as its parameters"
-msgstr "Opcio \"--display\" necesas X-an ekranblokon kiel parametro"
+#: terminal/terminal-options.c:344
+msgid ""
+"Option \"--dynamic-title-mode\" requires specifying the dynamic title mode "
+"as its parameter"
+msgstr "La opcio \"--dynamic-title-mode\" postulas la reĝimon de dinamika titolo kiel parametron"
 
-#: ../terminal/terminal-options.c:328
+#: terminal/terminal-options.c:359
 #, c-format
+msgid "Invalid argument for option \"--dynamic-title-mode\": %s"
+msgstr "Nevalida argumento por la opcio \"--dynamic-title-mode\": %s"
+
+#: terminal/terminal-options.c:369
+msgid ""
+"Option \"--initial-title\" requires specifying the initial title as its "
+"parameter"
+msgstr "La opcio \"--initial-title\" postulas la komencan titolon kiel parametron"
+
+#: terminal/terminal-options.c:393 terminal/terminal-options.c:412
+#, c-format
+msgid "Option \"%s\" requires specifying the color as its parameter"
+msgstr "La opcio \"%s\" postulas la koloron kiel parametron"
+
+#: terminal/terminal-options.c:400 terminal/terminal-options.c:419
+#, c-format
+msgid "Unable to parse color: %s"
+msgstr "Ne eblas analizi la koloron: %s"
+
+#: terminal/terminal-options.c:430
+msgid "Option \"--display\" requires specifying the X display as its parameter"
+msgstr "La opcio \"--display\" postulas la X-ekranon kiel parametron"
+
+#: terminal/terminal-options.c:445
 msgid ""
 "Option \"--geometry\" requires specifying the window geometry as its "
 "parameter"
-msgstr "Opcio \"--geometry\" necesas fenestran geometrion kiel parametro"
+msgstr "La opcio \"--geometry\" postulas la geometrion de fenestro kiel parametron"
 
-#: ../terminal/terminal-options.c:343
-#, c-format
+#: terminal/terminal-options.c:460
 msgid "Option \"--role\" requires specifying the window role as its parameter"
-msgstr "Opcio \"--role\" necesas fenestran regulon kiel parametro"
+msgstr "La opcio \"--role\" postulas la rolon de fenestro kiel parametron"
 
-#: ../terminal/terminal-options.c:358
-#, c-format
+#: terminal/terminal-options.c:475
+msgid ""
+"Option \"--workspace\" requires specifying the workspace number as its "
+"parameter"
+msgstr "La opcio \"--workspace\" postulas la numeron de laborspaco kiel parametron"
+
+#: terminal/terminal-options.c:489
 msgid ""
 "Option \"--sm-client-id\" requires specifying the unique session id as its "
 "parameter"
-msgstr ""
+msgstr "La opcio \"--sm-client-id\" postulas la unikan identigilon de seanco kiel parametron"
 
-#: ../terminal/terminal-options.c:373
-#, c-format
+#: terminal/terminal-options.c:504
 msgid ""
 "Option \"--startup-id\" requires specifying the startup id as its parameter"
-msgstr "Opcio \"--startup-id\" necesas startigan identigilon kiel parametro"
+msgstr "La opcio \"--startup-id\" postulas la startan identigilon kiel parametron"
 
-#: ../terminal/terminal-options.c:389
-#, c-format
+#: terminal/terminal-options.c:520
 msgid ""
 "Option \"--icon/-I\" requires specifying an icon name or filename as its "
 "parameter"
-msgstr ""
+msgstr "La opcio \"--icon/-I\" postulas nomon aŭ dosiernomon de bildsimbolo kiel parametron"
 
-#: ../terminal/terminal-options.c:458
+#: terminal/terminal-options.c:602
+msgid "Option \"--font\" requires specifying the font name as its parameter"
+msgstr "La opcio \"--font\" postulas la nomon de tiparo kiel parametron"
+
+#: terminal/terminal-options.c:620
+#, c-format
+msgid "Option \"--zoom\" requires specifying the zoom (%d .. %d) as its parameter"
+msgstr "La opcio \"--zoom\" postulas la zomon (%d .. %d) kiel parametron"
+
+#: terminal/terminal-options.c:636
+msgid "Option \"--class\" requires specifying the class name as its parameter"
+msgstr "La opcio \"--class\" postulas la nomon de klaso kiel parametron"
+
+#: terminal/terminal-options.c:654
+#, c-format
+msgid "Unknown option \"-%c\""
+msgstr "Nekonata opcio \"-%c\""
+
+#: terminal/terminal-options.c:657
 #, c-format
 msgid "Unknown option \"%s\""
 msgstr "Nekonata opcio \"%s\""
 
-#: ../terminal/terminal-preferences-dialog.c:311
-msgid "All Files"
-msgstr "Ĉiuj Dosieroj"
-
-#: ../terminal/terminal-preferences-dialog.c:317
-msgid "Image Files"
-msgstr "Bildaj Dosieroj"
-
-#: ../terminal/terminal-preferences-dialog.c:732
-msgid "Load Presets..."
-msgstr ""
-
-#: ../terminal/terminal-preferences.c:879
-msgid "Terminal"
-msgstr "Terminalo"
-
-#: ../terminal/terminal-screen.c:396 ../terminal/terminal-screen.c:681
-#: ../terminal/terminal-screen.c:1826
-msgid "Untitled"
-msgstr "Sentitola"
-
-#: ../terminal/terminal-screen.c:581
-#, c-format
-msgid "Unable to determine your login shell."
-msgstr "Neebla trovi vian salutŝelon"
-
-#: ../terminal/terminal-screen.c:1525 ../terminal/terminal-screen.c:1554
-msgid "Failed to execute child"
-msgstr "Fiaskrulis filon"
-
-#: ../terminal/terminal-screen.c:2170
-msgid "Close this tab"
-msgstr "Fermu ĉi Langeton"
-
-#: ../terminal/terminal-search-dialog.c:90
-msgid "Find"
-msgstr ""
-
-#: ../terminal/terminal-search-dialog.c:95
-msgid "_Previous"
-msgstr ""
-
-#: ../terminal/terminal-search-dialog.c:100
-msgid "_Next"
-msgstr ""
-
-#: ../terminal/terminal-search-dialog.c:113
-msgid "_Search for:"
-msgstr ""
-
-#: ../terminal/terminal-search-dialog.c:128
-msgid "C_ase sensitive"
-msgstr ""
-
-#: ../terminal/terminal-search-dialog.c:134
-msgid "Match as _regular expression"
-msgstr ""
-
-#: ../terminal/terminal-search-dialog.c:140
-msgid "Match _entire word only"
-msgstr ""
-
-#: ../terminal/terminal-search-dialog.c:146
-msgid "_Wrap around"
-msgstr ""
-
-#: ../terminal/terminal-util.c:79 ../xfce4-terminal-default-apps.xml.in.in.h:1
-msgid "Xfce Terminal Emulator"
-msgstr "Xfce-Terminala Imitilo"
-
-#: ../terminal/terminal-util.c:86
-msgid "translator-credits"
-msgstr "Antono Vasiljev <antono.vasiljev@gmail.com>\nJarbas Araujo Jr <jarbasaraujojr@yahoo.com.br>\nRobin van der Vliet <info@robinvandervliet.com>\nSylvain Vedrenne <gnu_sylvain@xfce.org>"
-
-#: ../terminal/terminal-util.c:89
-msgid "Visit Terminal website"
-msgstr ""
-
-#: ../terminal/terminal-widget.c:325
-msgid "Copy Email Address"
-msgstr "Kopii retpoŝtadreson"
-
-#: ../terminal/terminal-widget.c:326
-msgid "Compose Email"
-msgstr "Krei retpoŝton"
-
-#: ../terminal/terminal-widget.c:330
-msgid "Copy Link Address"
-msgstr "Kopii ligilon"
-
-#: ../terminal/terminal-widget.c:331
-msgid "Open Link"
-msgstr "Malfermu Ligilon"
-
-#: ../terminal/terminal-widget.c:485
-#, c-format
-msgid ""
-"Unable to drop selection of type text/plain to terminal: Wrong format (%d) "
-"or length (%d)\n"
-msgstr "Fiaskis alglui kopiaĵon de la tipo teksto/glata en la terminalon: Misaranĝo (%d) aŭ longeco (%d)\n"
-
-#: ../terminal/terminal-widget.c:501
-#, c-format
-msgid ""
-"Unable to drop Mozilla URL on terminal: Wrong format (%d) or length (%d)\n"
-msgstr "Fiaskis alglui Mozillaan TTT-adreson en la terminalon: Misaranĝo (%d) aŭ longeco (%d)\n"
-
-#: ../terminal/terminal-widget.c:527
-#, c-format
-msgid "Unable to drop URI list on terminal: Wrong format (%d) or length (%d)\n"
-msgstr "Fiaskis alglui URI-an liston enterminalon: Misaranĝo (%d) aŭ longeco (%d)\n"
-
-#: ../terminal/terminal-widget.c:572
-#, c-format
-msgid "Received invalid color data: Wrong format (%d) or length (%d)\n"
-msgstr "Ricevis nevalidan kolordatumon: Misaranĝo (%d) aŭ longeco (%d)\n"
-
-#: ../terminal/terminal-widget.c:706
-#, c-format
-msgid "Failed to open the URL `%s'"
-msgstr ""
-
-#: ../terminal/terminal-window-dropdown.c:274
-msgid "Keep window open when it loses focus"
-msgstr ""
-
-#: ../terminal/terminal-window-dropdown.c:355
-msgid "Drop-down Terminal"
-msgstr ""
-
-#: ../terminal/terminal-window-dropdown.c:356
-msgid "Toggle Drop-down Terminal"
-msgstr ""
-
-#: ../terminal/terminal-window.c:196
-msgid "_File"
-msgstr "_Dosiero"
-
-#: ../terminal/terminal-window.c:197
-msgid "Open _Tab"
-msgstr "Malfermu _Langeton"
-
-#: ../terminal/terminal-window.c:197
-msgid "Open a new terminal tab"
-msgstr "Malfermu novan terminalolangeton"
-
-#: ../terminal/terminal-window.c:198
-msgid "Open T_erminal"
-msgstr "Malfermu T_erminalon"
-
-#: ../terminal/terminal-window.c:198
-msgid "Open a new terminal window"
-msgstr "Malfermu novan terminalofenestron"
-
-#: ../terminal/terminal-window.c:199
-msgid "_Detach Tab"
-msgstr "_Separu Langeton"
-
-#: ../terminal/terminal-window.c:200 ../terminal/terminal-window.c:510
-msgid "Close T_ab"
-msgstr ""
-
-#: ../terminal/terminal-window.c:201 ../terminal/terminal-window.c:514
-msgid "Close _Window"
-msgstr ""
-
-#: ../terminal/terminal-window.c:202
-msgid "_Edit"
-msgstr "_Redakti"
-
-#: ../terminal/terminal-window.c:203
-msgid "_Copy"
-msgstr "_Kopii"
-
-#: ../terminal/terminal-window.c:203
-msgid "Copy to clipboard"
-msgstr "Kopii al la tondejo"
-
-#: ../terminal/terminal-window.c:204
-msgid "_Paste"
-msgstr "_Alglui"
-
-#: ../terminal/terminal-window.c:204
-msgid "Paste from clipboard"
-msgstr "Alglui el tondejo"
-
-#: ../terminal/terminal-window.c:205
-msgid "Paste _Selection"
-msgstr ""
-
-#: ../terminal/terminal-window.c:206
-msgid "Select _All"
-msgstr "_Elekti ĉion"
-
-#: ../terminal/terminal-window.c:207
-msgid "Pr_eferences..."
-msgstr "Pr_eferoj..."
-
-#: ../terminal/terminal-window.c:207
-msgid "Open the preferences dialog"
-msgstr ""
-
-#: ../terminal/terminal-window.c:208
-msgid "_View"
-msgstr "_Vido"
-
-#: ../terminal/terminal-window.c:209
-msgid "_Terminal"
-msgstr "_Terminalo"
-
-#: ../terminal/terminal-window.c:210
-msgid "_Set Title..."
-msgstr "_Difinu Titolo..."
-
-#: ../terminal/terminal-window.c:211
-msgid "_Find..."
-msgstr ""
-
-#: ../terminal/terminal-window.c:212
-msgid "Find Ne_xt"
-msgstr ""
-
-#: ../terminal/terminal-window.c:213
-msgid "Find Pre_vious"
-msgstr ""
-
-#: ../terminal/terminal-window.c:214
-msgid "_Reset"
-msgstr "_Reŝarĝu"
-
-#: ../terminal/terminal-window.c:215
-msgid "_Clear Scrollback and Reset"
-msgstr ""
-
-#: ../terminal/terminal-window.c:216
-msgid "T_abs"
-msgstr "_Langetoj"
-
-#: ../terminal/terminal-window.c:217
-msgid "_Previous Tab"
-msgstr "A_ntaŭan Langeton"
-
-#: ../terminal/terminal-window.c:217
-msgid "Switch to previous tab"
-msgstr "Aliru antaŭan langeton"
-
-#: ../terminal/terminal-window.c:218
-msgid "_Next Tab"
-msgstr "_Proksiman langeton"
-
-#: ../terminal/terminal-window.c:218
-msgid "Switch to next tab"
-msgstr "Aliru proksiman langeton"
-
-#: ../terminal/terminal-window.c:219
-msgid "Move Tab _Left"
-msgstr ""
-
-#: ../terminal/terminal-window.c:220
-msgid "Move Tab _Right"
-msgstr ""
-
-#: ../terminal/terminal-window.c:221
-msgid "_Help"
-msgstr "_Helpo"
-
-#: ../terminal/terminal-window.c:222
-msgid "_Contents"
-msgstr "_Enhavo"
-
-#: ../terminal/terminal-window.c:222
-msgid "Display help contents"
-msgstr "Montru helpenhavon"
-
-#: ../terminal/terminal-window.c:223
-msgid "_About"
-msgstr "_Pri"
-
-#: ../terminal/terminal-window.c:224
-msgid "_Input Methods"
-msgstr "_Enirmetodoj"
-
-#: ../terminal/terminal-window.c:229
-msgid "Show _Menubar"
-msgstr "Malkaŝu _Menuostrion"
-
-#: ../terminal/terminal-window.c:229
-msgid "Show/hide the menubar"
-msgstr "Kaŝu/Malkaŝu la menuostrion"
-
-#: ../terminal/terminal-window.c:230
-msgid "Show _Toolbar"
-msgstr ""
-
-#: ../terminal/terminal-window.c:230
-msgid "Show/hide the toolbar"
-msgstr ""
-
-#: ../terminal/terminal-window.c:231
-msgid "Show Window _Borders"
-msgstr "Malkaŝu Fenestro_bordojn"
-
-#: ../terminal/terminal-window.c:231
-msgid "Show/hide the window decorations"
-msgstr "Kaŝu/Malkaŝu la fenestrodekoraciojn"
-
-#: ../terminal/terminal-window.c:232
-msgid "_Fullscreen"
-msgstr "_Tutekrana"
-
-#: ../terminal/terminal-window.c:232
-msgid "Toggle fullscreen mode"
-msgstr "Aktivigu tutekranan reĝimon"
-
-#. create encoding action
-#: ../terminal/terminal-window.c:366
-msgid "Set _Encoding"
-msgstr ""
-
-#: ../terminal/terminal-window.c:502
-msgid "Warning"
-msgstr "Averto"
-
-#: ../terminal/terminal-window.c:533
-#, c-format
-msgid ""
-"This window has %d tabs open. Closing this window\n"
-"will also close all its tabs."
-msgstr ""
-
-#: ../terminal/terminal-window.c:536
-msgid "Close all tabs?"
-msgstr "Ĉu fermi ĉiujn langetojn?"
-
-#: ../terminal/terminal-window.c:549
-msgid "Do _not ask me again"
-msgstr "_Ne redemandu"
-
-#: ../terminal/terminal-window.c:1593
-msgid "Window Title|Set Title"
-msgstr "Fenestrotitolo|Difinu Titolon"
-
-#: ../terminal/terminal-window.c:1606
-msgid "_Title:"
-msgstr "_Titolo:"
-
-#: ../terminal/terminal-window.c:1620
-msgid "Enter the title for the current terminal tab"
-msgstr "Eniru la titolon por ĉi terminalan lengeton"
-
-#: ../terminal/terminal-window.c:1668
-msgid "Failed to create the regular expression"
-msgstr ""
-
-#: ../terminal/terminal-preferences.glade.h:1
-msgid "Replaces initial title"
-msgstr "Anstataŭas la pratitolon"
-
-#: ../terminal/terminal-preferences.glade.h:2
-msgid "Goes before initial title"
-msgstr "Aperas antaŭ la pratitolo"
-
-#: ../terminal/terminal-preferences.glade.h:3
-msgid "Goes after initial title"
-msgstr "Aperas post la pratitolo"
-
-#: ../terminal/terminal-preferences.glade.h:4
-msgid "Isn't displayed"
-msgstr "Ne estas montrata"
-
-#: ../terminal/terminal-preferences.glade.h:5
-msgid "Disabled"
-msgstr "Neebligita"
-
-#: ../terminal/terminal-preferences.glade.h:6
-msgid "On the left side"
-msgstr "Maldekstre"
-
-#: ../terminal/terminal-preferences.glade.h:7
-msgid "On the right side"
-msgstr "Dekstre"
-
-#: ../terminal/terminal-preferences.glade.h:8
-msgid "None (use solid color)"
-msgstr "Neniu (uzu solidan koloron)"
-
-#: ../terminal/terminal-preferences.glade.h:9
-msgid "Background image"
-msgstr "Fonbildo"
-
-#: ../terminal/terminal-preferences.glade.h:10
-msgid "Transparent background"
-msgstr "Travidebla fono"
-
-#: ../terminal/terminal-preferences.glade.h:11
-msgid "Auto-detect"
-msgstr "Aŭtodetektas"
-
-#: ../terminal/terminal-preferences.glade.h:12
-msgid "ASCII DEL"
-msgstr "ASCIIa Viŝklavo"
-
-#: ../terminal/terminal-preferences.glade.h:13
-msgid "Escape sequence"
-msgstr "Reĝimklava sekvenco"
-
-#: ../terminal/terminal-preferences.glade.h:14
-msgid "Control-H"
-msgstr "Control-H"
-
-#: ../terminal/terminal-preferences.glade.h:15
-msgid "Erase TTY"
-msgstr ""
-
-#: ../terminal/terminal-preferences.glade.h:16
-msgid "Tiled"
-msgstr ""
-
-#: ../terminal/terminal-preferences.glade.h:17
-msgid "Centered"
-msgstr "Centrigita"
-
-#: ../terminal/terminal-preferences.glade.h:18
-msgid "Scaled"
-msgstr "Proporcia"
-
-#: ../terminal/terminal-preferences.glade.h:19
-msgid "Stretched"
-msgstr "Streĉita"
-
-#: ../terminal/terminal-preferences.glade.h:20
+#: terminal/terminal-preferences-dialog.c:226 xfce4-terminal.desktop.in:17
 msgid "Terminal Preferences"
 msgstr "Agordoj de Terminalo"
 
-#: ../terminal/terminal-preferences.glade.h:21
-msgid "_Initial title:"
-msgstr "Prat_itolo:"
+#. add the "Close" button
+#: terminal/terminal-preferences-dialog.c:233
+#: terminal/terminal-search-dialog.c:115
+msgid "_Close"
+msgstr "_Fermi"
 
-#: ../terminal/terminal-preferences.glade.h:22
-msgid "_Dynamically-set title:"
-msgstr "_Dumruldifina titolo:"
+#. add the "Help" button
+#: terminal/terminal-preferences-dialog.c:241 terminal/terminal-window.c:812
+msgid "_Help"
+msgstr "_Helpo"
 
-#: ../terminal/terminal-preferences.glade.h:23
+#. * General
+#. section: General
+#: terminal/terminal-preferences-dialog.c:258
+#: terminal/terminal-preferences-dialog.c:1158
+msgid "General"
+msgstr "Ĝenerala"
+
+#. section: Title
+#: terminal/terminal-preferences-dialog.c:266
 msgid "Title"
 msgstr "Titolo"
 
-#: ../terminal/terminal-preferences.glade.h:24
-msgid "_Run command as login shell"
-msgstr "_Lanĉu komandon kiel ŝelsaluto"
+#: terminal/terminal-preferences-dialog.c:268
+msgid "_Initial title:"
+msgstr "_Komenca titolo:"
 
-#: ../terminal/terminal-preferences.glade.h:25
+#: terminal/terminal-preferences-dialog.c:284
+msgid "Dynamically-set title:"
+msgstr "Dinamike agordita titolo:"
+
+#: terminal/terminal-preferences-dialog.c:290
+msgid "Replaces initial title"
+msgstr "Anstataŭas la komencan titolon"
+
+#: terminal/terminal-preferences-dialog.c:291
+msgid "Goes before initial title"
+msgstr "Aperas antaŭ la komenca titolo"
+
+#: terminal/terminal-preferences-dialog.c:292
+msgid "Goes after initial title"
+msgstr "Aperas post la komenca titolo"
+
+#: terminal/terminal-preferences-dialog.c:293
+msgid "Isn't displayed"
+msgstr "Ne estas montrata"
+
+#. section: Command
+#: terminal/terminal-preferences-dialog.c:305
+msgid "Command"
+msgstr "Komando"
+
+#: terminal/terminal-preferences-dialog.c:307
+msgid "_Run command as login shell"
+msgstr "_Lanĉi komandon kiel salutan ŝelon"
+
+#: terminal/terminal-preferences-dialog.c:311
 msgid ""
 "Select this option to force Terminal to run your shell as a login shell when"
 " you open new terminals. See the documentation of your shell for details "
 "about differences between running it as interactive shell and running it as "
 "login shell."
-msgstr "Elektu ĉi opcion por obligi la Terminalon lanĉi vian ŝelon kiel salutŝelo kiam vi malfermas terminalojn. Vidu vian ŝelmanlibron por detaloj pri ladiferencoj inter dialoga ŝelo kaj saluta ŝelo "
+msgstr "Elektu ĉi tiun opcion por devigi la terminalon lanĉi vian ŝelon kiel salutan ŝelon, kiam vi malfermas novajn terminalojn. Vidu la dokumentaron de via ŝelo por detaloj pri la diferencoj inter interaga ŝelo kaj saluta ŝelo."
 
-#: ../terminal/terminal-preferences.glade.h:26
-msgid "_Update utmp/wtmp records when command is launched"
-msgstr "A_ktualigas utmp/wtmp datumojn kiam komando startiĝas"
+#: terminal/terminal-preferences-dialog.c:322
+msgid "_Run a custom command instead of my shell"
+msgstr "_Lanĉi propran komandon anstataŭ mia ŝelo"
 
-#: ../terminal/terminal-preferences.glade.h:27
-msgid "Command"
-msgstr "Komando"
-
-#: ../terminal/terminal-preferences.glade.h:28
-msgid "Scroll single _line using Shift-Up/-Down keys"
-msgstr ""
-
-#: ../terminal/terminal-preferences.glade.h:29
+#: terminal/terminal-preferences-dialog.c:326
 msgid ""
-"Enable this option to be able to scroll by a single line using the up/down "
-"arrow keys together with the Shift key."
-msgstr ""
+"Select this option to force Terminal to run a custom command instead of your"
+" shell when you open new terminals"
+msgstr "Elektu ĉi tiun opcion por devigi la terminalon lanĉi propran komandon anstataŭ via ŝelo, kiam vi malfermas novajn terminalojn"
 
-#: ../terminal/terminal-preferences.glade.h:30
-msgid "Scroll on ou_tput"
-msgstr ""
+#: terminal/terminal-preferences-dialog.c:334
+msgid "Custom command:"
+msgstr "Propra komando:"
 
-#: ../terminal/terminal-preferences.glade.h:31
+#: terminal/terminal-preferences-dialog.c:359
+msgid "_Working directory:"
+msgstr "La_bordosierujo:"
+
+#: terminal/terminal-preferences-dialog.c:363
+msgid ""
+"Select this option to make new terminals (tabs or windows) use custom "
+"working directory. Otherwise, current working directory will be used."
+msgstr "Elektu ĉi tiun opcion, por ke novaj terminaloj (langetoj aŭ fenestroj) uzu propran labordosierujon. Alie la nuna labordosierujo estos uzata."
+
+#. section: Scrolling
+#: terminal/terminal-preferences-dialog.c:384
+msgid "Scrolling"
+msgstr "Rulumado"
+
+#: terminal/terminal-preferences-dialog.c:386
+msgid "_Scroll on output"
+msgstr "_Rulumi ĉe eligo"
+
+#: terminal/terminal-preferences-dialog.c:390
 msgid ""
 "This option controls whether the terminal will scroll down automatically "
 "whenever new output is generated by the commands running inside the "
 "terminal."
-msgstr "Ĉi opcio difinas ĉu la terminalo suben-rulumos aŭtomatekiam novajn elirdatumojn generacias la komando rulanta en la terminalo "
+msgstr "Ĉi tiu opcio difinas, ĉu la terminalo aŭtomate rulumas malsupren ĉiufoje, kiam la komandoj rulantaj en la terminalo generas novan eligon."
 
-#: ../terminal/terminal-preferences.glade.h:32
-msgid "Scroll on _keystroke"
-msgstr ""
+#: terminal/terminal-preferences-dialog.c:396
+msgid "_Scroll on keystroke"
+msgstr "R_ulumi ĉe klavpremo"
 
-#: ../terminal/terminal-preferences.glade.h:33
+#: terminal/terminal-preferences-dialog.c:400
 msgid ""
-"Enables you to press any key on the keyboard to scroll down the terminal "
-"window to the command prompt."
-msgstr "Ebligas vin premi ajnan klavon por suben-rulumi la terminalofenestron ĝisla komandoinvito."
+"Enables you to press any key on the keyboard to scroll down the terminal to "
+"the command prompt."
+msgstr "Ebligas al vi premi iun ajn klavon por rulumi la terminalon malsupren al la komandinvito."
 
-#: ../terminal/terminal-preferences.glade.h:34
-msgid "Scr_ollbar is:"
-msgstr ""
+#: terminal/terminal-preferences-dialog.c:410
+msgid "_Enable kinetic scrolling"
+msgstr "Ŝ_alti kinetan rulumadon"
 
-#: ../terminal/terminal-preferences.glade.h:35
-msgid "Scroll_back:"
-msgstr ""
-
-#: ../terminal/terminal-preferences.glade.h:36
+#: terminal/terminal-preferences-dialog.c:414
 msgid ""
-"Specifies the number of lines that you can scroll back using the scrollbar."
-msgstr "Difinas la nombron da linioj malantaŭen rulumeblaj per la rulumstrio."
+"This controls whether scrolling \"coasts\" to a stop when releasing a "
+"touchpad or touchscreen."
+msgstr "Tio difinas, ĉu la rulumado inerte daŭras ĝis halto, kiam oni ellasas tuŝplaton aŭ tuŝekranon."
 
-#: ../terminal/terminal-preferences.glade.h:37
-msgid "Scrolling"
-msgstr ""
+#: terminal/terminal-preferences-dialog.c:423
+msgid "Scrollbar is:"
+msgstr "Rulumskalo estas:"
 
-#: ../terminal/terminal-preferences.glade.h:38
-msgid "_General"
-msgstr ""
+#: terminal/terminal-preferences-dialog.c:429
+msgid "Disabled"
+msgstr "Malebligita"
 
-#: ../terminal/terminal-preferences.glade.h:39
-msgid "_Keep window open when it loses focus"
-msgstr ""
+#: terminal/terminal-preferences-dialog.c:430
+msgid "On the left side"
+msgstr "Maldekstre"
 
-#: ../terminal/terminal-preferences.glade.h:40
-msgid "Always keep window on _top"
-msgstr ""
+#: terminal/terminal-preferences-dialog.c:431
+msgid "On the right side"
+msgstr "Dekstre"
 
-#: ../terminal/terminal-preferences.glade.h:41
-msgid "Use shortcut to _focus visible window"
-msgstr ""
+#: terminal/terminal-preferences-dialog.c:444
+msgid "Scrollback:"
+msgstr "Rulumhistorio:"
 
-#: ../terminal/terminal-preferences.glade.h:42
+#: terminal/terminal-preferences-dialog.c:460
+msgid "_Unlimited Scrollback"
+msgstr "_Senlima rulumhistorio"
+
+#: terminal/terminal-preferences-dialog.c:464
+msgid "This controls whether the terminal will have no limits on scrollback."
+msgstr "Tio difinas, ĉu la rulumhistorio de la terminalo estas senlima."
+
+#: terminal/terminal-preferences-dialog.c:471
+msgid "_Enable overlay scrolling (Requires restart)"
+msgstr "Ŝalti surm_etitan rulumadon (postulas restarton)"
+
+#: terminal/terminal-preferences-dialog.c:475
 msgid ""
-"If enabled, the shortcut to open and retract the window will give focus, "
-"rather than closing it, if it has previously lost focus"
-msgstr ""
+"This controls whether scrollbar is drawn as an overlay (auto-hide) or not."
+msgstr "Tio difinas, ĉu la rulumskalo estas desegnata kiel surmetaĵo (aŭtomate kaŝata) aŭ ne."
 
-#: ../terminal/terminal-preferences.glade.h:43
-msgid "Show _status icon in notification area"
-msgstr ""
+#. section: Cursor
+#: terminal/terminal-preferences-dialog.c:482
+msgid "Cursor"
+msgstr "Kursoro"
 
-#: ../terminal/terminal-preferences.glade.h:44
+#: terminal/terminal-preferences-dialog.c:484
+msgid "Cursor shape:"
+msgstr "Formo de kursoro:"
+
+#: terminal/terminal-preferences-dialog.c:490
+msgid "Block"
+msgstr "Bloko"
+
+#: terminal/terminal-preferences-dialog.c:491
+msgid "I-Beam"
+msgstr "Vertikala streko"
+
+#: terminal/terminal-preferences-dialog.c:492
+msgid "Underline"
+msgstr "Substreko"
+
+#: terminal/terminal-preferences-dialog.c:502
+msgid "Cursor blinks"
+msgstr "La kursoro pulsas"
+
+#: terminal/terminal-preferences-dialog.c:506
+msgid "This option controls whether the cursor will be blinking or not."
+msgstr "Ĉi tiu opcio difinas, ĉu la kursoro pulsas."
+
+#. section: Clipboard
+#: terminal/terminal-preferences-dialog.c:513
+msgid "Clipboard"
+msgstr "Tondujo"
+
+#: terminal/terminal-preferences-dialog.c:515
+msgid "Automatically copy selection to clipboard"
+msgstr "Aŭtomate kopii la elektaĵon al la tondujo"
+
+#: terminal/terminal-preferences-dialog.c:522
+msgid "Show unsafe paste dialog"
+msgstr "Montri dialogon pri nesekura algluo"
+
+#: terminal/terminal-preferences-dialog.c:526
+msgid ""
+"Show a dialog that allows one to edit text that is considered unsafe for "
+"pasting"
+msgstr "Montri dialogon, kiu ebligas redakti tekston konsideratan nesekura por alglui"
+
+#. * Drop-down
+#: terminal/terminal-preferences-dialog.c:535
+msgid "Drop-down"
+msgstr "Falmenua reĝimo"
+
+#. section: Behavior
+#: terminal/terminal-preferences-dialog.c:544
 msgid "Behavior"
-msgstr ""
+msgstr "Konduto"
 
-#: ../terminal/terminal-preferences.glade.h:45
-msgid "Wi_dth:"
-msgstr ""
+#: terminal/terminal-preferences-dialog.c:546
+msgid "_Keep window open when it loses focus"
+msgstr "_Teni la fenestron malfermita, kiam ĝi perdas la fokuson"
 
-#: ../terminal/terminal-preferences.glade.h:46
-msgid "He_ight:"
-msgstr ""
+#: terminal/terminal-preferences-dialog.c:556
+msgid "_Use app shortcut to focus the window"
+msgstr "_Uzi fulmoklavon de la aplikaĵo por enfokusigi la fenestron"
 
-#: ../terminal/terminal-preferences.glade.h:47
-msgid "_Opacity:"
-msgstr ""
+#: terminal/terminal-preferences-dialog.c:560
+msgid ""
+"If enabled, the app shortcut for 'xfce4-terminal --drop-down', which "
+"normally opens and closes the window, will give it focus if the option to "
+"keep the window open is checked."
+msgstr "Se ŝaltita, la fulmoklavo por 'xfce4-terminal --drop-down', kiu normale malfermas kaj fermas la fenestron, donos al ĝi la fokuson, se la opcio teni la fenestron malfermita estas elektita."
 
-#: ../terminal/terminal-preferences.glade.h:48
-msgid "D_uration:"
-msgstr ""
+#: terminal/terminal-preferences-dialog.c:571
+msgid "_Always keep window above"
+msgstr "Ĉi_am teni la fenestron supre"
 
-#: ../terminal/terminal-preferences.glade.h:49
-msgid "ms"
-msgstr ""
+#: terminal/terminal-preferences-dialog.c:584
+msgid "_Show status icon in notification area"
+msgstr "Montri stat_bildsimbolon en la sciiga areo"
 
-#: ../terminal/terminal-preferences.glade.h:50
-msgid "_Always show tabs"
-msgstr ""
-
-#: ../terminal/terminal-preferences.glade.h:51
+#. section: Appearance & Animation
+#: terminal/terminal-preferences-dialog.c:593
 msgid "Appearance and Animation"
-msgstr ""
+msgstr "Aspekto kaj animacio"
 
-#: ../terminal/terminal-preferences.glade.h:52
-msgid "L_eft"
-msgstr "Mal_dekstra"
+#: terminal/terminal-preferences-dialog.c:595
+msgid "Width:"
+msgstr "Larĝo:"
 
-#: ../terminal/terminal-preferences.glade.h:53
+#: terminal/terminal-preferences-dialog.c:617
+msgid "Height:"
+msgstr "Alto:"
+
+#: terminal/terminal-preferences-dialog.c:639
+#: terminal/terminal-preferences-dialog.c:918
+msgid "Opacity:"
+msgstr "Opakeco:"
+
+#: terminal/terminal-preferences-dialog.c:661
+msgid "Duration:"
+msgstr "Daŭro:"
+
+#. TRANSLATORS: the unit for milliseconds
+#: terminal/terminal-preferences-dialog.c:676
+msgid "ms"
+msgstr "ms"
+
+#: terminal/terminal-preferences-dialog.c:684
+msgid "_Always show tabs"
+msgstr "Ĉiam montri _langetojn"
+
+#: terminal/terminal-preferences-dialog.c:694
+msgid "_Show window borders"
+msgstr "Montri _bordojn de fenestro"
+
+#. section: Position
+#: terminal/terminal-preferences-dialog.c:703
+msgid "Position"
+msgstr "Pozicio"
+
+#: terminal/terminal-preferences-dialog.c:705
+msgid "Left"
+msgstr "Maldekstra"
+
+#: terminal/terminal-preferences-dialog.c:727
 msgid "Right"
 msgstr "Dekstra"
 
-#: ../terminal/terminal-preferences.glade.h:54
-msgid "Move to monitor with poi_nter"
-msgstr ""
+#: terminal/terminal-preferences-dialog.c:735
+msgid "Up"
+msgstr "Supren"
 
-#: ../terminal/terminal-preferences.glade.h:55
-msgid "Position"
-msgstr ""
+#: terminal/terminal-preferences-dialog.c:749
+msgid "Down"
+msgstr "Malsupren"
 
-#: ../terminal/terminal-preferences.glade.h:56
-msgid "Drop-do_wn"
-msgstr ""
+#: terminal/terminal-preferences-dialog.c:757
+msgid "_Move to monitor with pointer"
+msgstr "_Movi al la ekrano kun la musmontrilo"
 
-#: ../terminal/terminal-preferences.glade.h:57
-msgid "Choose Terminal Font"
-msgstr "Elektu terminalan tiparon"
+#. * Appearance
+#: terminal/terminal-preferences-dialog.c:769
+msgid "Appearance"
+msgstr "Aspekto"
 
-#: ../terminal/terminal-preferences.glade.h:58
-msgid "Allow bold te_xt"
-msgstr ""
-
-#: ../terminal/terminal-preferences.glade.h:59
-msgid ""
-"Enable this option to allow applications running inside the terminal windows"
-" to use bold text."
-msgstr "Ebligu ĉi opcion por permesi aplikaĵojn rulantaj en la terminalfenestro uzi grasan tekston"
-
-#: ../terminal/terminal-preferences.glade.h:60
+#. section: Font
+#: terminal/terminal-preferences-dialog.c:777
 msgid "Font"
 msgstr "Tiparo"
 
-#: ../terminal/terminal-preferences.glade.h:61
-msgid "_File:"
-msgstr "_Dosiero:"
+#: terminal/terminal-preferences-dialog.c:779
+msgid "_Use system font"
+msgstr "Uzi _sisteman tiparon"
 
-#: ../terminal/terminal-preferences.glade.h:62
-msgid "St_yle:"
-msgstr "St_ilo:"
+#: terminal/terminal-preferences-dialog.c:783
+msgid "Enable this to use system-wide monospace font."
+msgstr "Ŝaltu ĉi tion por uzi la tutsisteman egallarĝan tiparon."
 
-#: ../terminal/terminal-preferences.glade.h:63
-msgid "Select Background Image File"
-msgstr ""
+#: terminal/terminal-preferences-dialog.c:803
+msgid "_Allow bold text"
+msgstr "_Permesi grasan tekston"
 
-#: ../terminal/terminal-preferences.glade.h:64
-msgid "Transpare_ncy:"
-msgstr ""
+#: terminal/terminal-preferences-dialog.c:807
+msgid ""
+"Enable this to allow applications running inside the terminal windows to use"
+" bold font."
+msgstr "Ŝaltu ĉi tion por permesi al aplikaĵoj rulantaj en la terminalaj fenestroj uzi grasan tiparon."
 
-#: ../terminal/terminal-preferences.glade.h:65
+#: terminal/terminal-preferences-dialog.c:814
+msgid "Text blinks:"
+msgstr "Teksto pulsas:"
+
+#: terminal/terminal-preferences-dialog.c:815
+msgid ""
+"Controls whether text in the terminal is allowed to blink when '\\e[5m' "
+"escape codes are used."
+msgstr "Difinas, ĉu teksto en la terminalo rajtas pulsi, kiam la eskapaj kodoj '\\e[5m' estas uzataj."
+
+#: terminal/terminal-preferences-dialog.c:822
+msgid "Never"
+msgstr "Neniam"
+
+#: terminal/terminal-preferences-dialog.c:823
+msgid "When focused"
+msgstr "Kiam enfokusigita"
+
+#: terminal/terminal-preferences-dialog.c:824
+msgid "When unfocused"
+msgstr "Kiam ne enfokusigita"
+
+#: terminal/terminal-preferences-dialog.c:825
+msgid "Always"
+msgstr "Ĉiam"
+
+#: terminal/terminal-preferences-dialog.c:839
+msgid "Cell spacing:"
+msgstr "Interspaco de ĉeloj:"
+
+#: terminal/terminal-preferences-dialog.c:852
+msgid "x width"
+msgstr "x larĝo"
+
+#: terminal/terminal-preferences-dialog.c:865
+msgid "x height"
+msgstr "x alto"
+
+#: terminal/terminal-preferences-dialog.c:870
+#: terminal/terminal-preferences-dialog.c:1535 terminal/terminal-window.c:2842
+msgid "Reset"
+msgstr "Restarigi"
+
+#. section: Background
+#: terminal/terminal-preferences-dialog.c:879
 msgid "Background"
-msgstr ""
+msgstr "Fono"
 
-#: ../terminal/terminal-preferences.glade.h:66
-msgid "Display _menubar in new windows"
-msgstr "Montru _menuostrion en novaj fenestroj"
+#: terminal/terminal-preferences-dialog.c:882
+msgid "None (use solid color)"
+msgstr "Neniu (uzi unuecan koloron)"
 
-#: ../terminal/terminal-preferences.glade.h:67
-msgid ""
-"Enable this option to show the menubar in newly created terminal windows."
-msgstr "Ebligu ĉi opcion por montri menuostrion ĉe ĵuskreitaj terminalfenestroj."
+#: terminal/terminal-preferences-dialog.c:883
+msgid "Background image"
+msgstr "Fonbildo"
 
-#: ../terminal/terminal-preferences.glade.h:68
-msgid "Display _toolbar in new windows"
-msgstr ""
+#: terminal/terminal-preferences-dialog.c:884
+msgid "Transparent Background"
+msgstr "Travidebla fono"
 
-#: ../terminal/terminal-preferences.glade.h:69
-msgid ""
-"Enable this option to show the toolbar in newly created terminal windows."
-msgstr ""
+#: terminal/terminal-preferences-dialog.c:953
+msgid "File:"
+msgstr "Dosiero:"
 
-#: ../terminal/terminal-preferences.glade.h:70
-msgid "Display _borders around new windows"
-msgstr "Montru _bordoj ĉirkaŭ novaj fenestroj"
+#: terminal/terminal-preferences-dialog.c:970
+msgid "All Files"
+msgstr "Ĉiuj Dosieroj"
 
-#: ../terminal/terminal-preferences.glade.h:71
+#: terminal/terminal-preferences-dialog.c:976
+msgid "Image Files"
+msgstr "Bildodosieroj"
+
+#: terminal/terminal-preferences-dialog.c:984
+msgid "Adjustment:"
+msgstr "Ĝustigo:"
+
+#: terminal/terminal-preferences-dialog.c:990
+msgid "Tiled"
+msgstr "Kahele"
+
+#: terminal/terminal-preferences-dialog.c:991
+msgid "Centered"
+msgstr "Centrigita"
+
+#: terminal/terminal-preferences-dialog.c:992
+msgid "Scaled"
+msgstr "Proporcia"
+
+#: terminal/terminal-preferences-dialog.c:993
+msgid "Stretched"
+msgstr "Streĉita"
+
+#: terminal/terminal-preferences-dialog.c:994
+msgid "Filled"
+msgstr "Plenigita"
+
+#: terminal/terminal-preferences-dialog.c:1005
+msgid "Shading:"
+msgstr "Ombrado:"
+
+#. section: Opening new windows
+#: terminal/terminal-preferences-dialog.c:1021
+msgid "Opening New Windows"
+msgstr "Malfermo de novaj fenestroj"
+
+#: terminal/terminal-preferences-dialog.c:1023
+msgid "_Display menubar in new windows"
+msgstr "Montri _menubreton en novaj fenestroj"
+
+#: terminal/terminal-preferences-dialog.c:1027
+msgid "Enable this option to show menubars in newly created terminal windows."
+msgstr "Ŝaltu ĉi tiun opcion por montri menubretojn en nove kreitaj terminalaj fenestroj."
+
+#: terminal/terminal-preferences-dialog.c:1034
+msgid "_Display toolbar in new windows"
+msgstr "Montri _ilobreton en novaj fenestroj"
+
+#: terminal/terminal-preferences-dialog.c:1038
+msgid "Enable this option to show toolbar in newly created terminal windows."
+msgstr "Ŝaltu ĉi tiun opcion por montri ilobreton en nove kreitaj terminalaj fenestroj."
+
+#: terminal/terminal-preferences-dialog.c:1045
+msgid "_Display borders around new windows"
+msgstr "Montri b_ordojn ĉirkaŭ novaj fenestroj"
+
+#: terminal/terminal-preferences-dialog.c:1049
 msgid ""
 "Enable this option to show window decorations around newly created terminal "
 "windows."
-msgstr "Ebligu ĉi opcion por montri fenestrdekoraciojn ĉirkaŭ la novkreitaj terminalfenestroj."
+msgstr "Ŝaltu ĉi tiun opcion por montri fenestrajn ornamaĵojn ĉirkaŭ nove kreitaj terminalaj fenestroj."
 
-#: ../terminal/terminal-preferences.glade.h:72
-msgid "Default geometry:"
-msgstr ""
+#: terminal/terminal-preferences-dialog.c:1056
+msgid "_Maximize new windows"
+msgstr "Maksimumigi _novajn fenestrojn"
 
-#: ../terminal/terminal-preferences.glade.h:73
-msgid "c_olumns"
-msgstr ""
+#: terminal/terminal-preferences-dialog.c:1060
+msgid "Enable this option to maximize newly created terminal windows."
+msgstr "Ŝaltu ĉi tiun opcion por maksimumigi nove kreitajn terminalajn fenestrojn."
 
-#: ../terminal/terminal-preferences.glade.h:74
-msgid "row_s"
-msgstr ""
+#: terminal/terminal-preferences-dialog.c:1067
+msgid "Default geometry"
+msgstr "Defaŭlta geometrio"
 
-#: ../terminal/terminal-preferences.glade.h:75
-msgid "Opening New Windows"
-msgstr ""
+#: terminal/terminal-preferences-dialog.c:1085
+msgid "columns"
+msgstr "kolumnoj"
 
-#: ../terminal/terminal-preferences.glade.h:76
-msgid "Reset tab activity _indicator after"
-msgstr ""
+#: terminal/terminal-preferences-dialog.c:1103
+msgid "rows"
+msgstr "vicoj"
 
-#: ../terminal/terminal-preferences.glade.h:77
+#. section: Tabs
+#: terminal/terminal-preferences-dialog.c:1115
+msgid "Tabs"
+msgstr "Langetoj"
+
+#: terminal/terminal-preferences-dialog.c:1117
+msgid "Reset tab activity indicator after"
+msgstr "Restarigi la indikilon de langeta aktiveco post"
+
+#: terminal/terminal-preferences-dialog.c:1130
 msgid "seconds"
 msgstr "sekundoj"
 
-#: ../terminal/terminal-preferences.glade.h:78
-msgid "Tab Activity Indicator"
-msgstr ""
+#: terminal/terminal-preferences-dialog.c:1138
+msgid "_Use custom styling to make tabs slim (restart required)"
+msgstr "_Uzi propran stilon por maldikaj langetoj (postulas restarton)"
 
-#: ../terminal/terminal-preferences.glade.h:79
-msgid "_Appearance"
-msgstr ""
+#. * Colors
+#: terminal/terminal-preferences-dialog.c:1150
+msgid "Colors"
+msgstr "Koloroj"
 
-#: ../terminal/terminal-preferences.glade.h:80
-msgid "_Text color:"
-msgstr ""
+#: terminal/terminal-preferences-dialog.c:1160
+msgid "Text Color:"
+msgstr "Koloro de teksto:"
 
-#: ../terminal/terminal-preferences.glade.h:81
-msgid "_Background color:"
-msgstr "_Fonkoloro:"
+#: terminal/terminal-preferences-dialog.c:1175
+msgid "Background Color:"
+msgstr "Koloro de fono:"
 
-#: ../terminal/terminal-preferences.glade.h:82
-msgid "Tab activit_y color:"
-msgstr ""
+#: terminal/terminal-preferences-dialog.c:1190
+msgid "Tab activity color:"
+msgstr "Koloro de langeta aktiveco:"
 
-#: ../terminal/terminal-preferences.glade.h:83
-msgid "Cu_rsor color:"
-msgstr ""
+#: terminal/terminal-preferences-dialog.c:1208
+msgid "_Use system theme colors for text and background"
+msgstr "_Uzi kolorojn de la sistema etoso por teksto kaj fono"
 
-#: ../terminal/terminal-preferences.glade.h:84
+#: terminal/terminal-preferences-dialog.c:1218
 msgid "_Vary the background color for each tab"
-msgstr ""
+msgstr "_Variigi la fonkoloron por ĉiu langeto"
 
-#: ../terminal/terminal-preferences.glade.h:85
+#: terminal/terminal-preferences-dialog.c:1222
 msgid ""
 "The random color is based on the selected background color, keeping the same"
-" brightness. "
-msgstr ""
+" brightness."
+msgstr "La hazarda koloro baziĝas sur la elektita fonkoloro, kun la sama heleco."
 
-#: ../terminal/terminal-preferences.glade.h:86
-msgid "Choose background color"
-msgstr ""
+#: terminal/terminal-preferences-dialog.c:1232
+msgid "_Enable sixel graphics"
+msgstr "Ŝalti sixel-_grafikon"
 
-#: ../terminal/terminal-preferences.glade.h:87
-msgid "Color Selector"
-msgstr "Kolorelektilo"
+#. section: Custom colors
+#: terminal/terminal-preferences-dialog.c:1242
+msgid "Custom Colors"
+msgstr "Propraj koloroj"
 
-#: ../terminal/terminal-preferences.glade.h:88
-msgid "Open a dialog to specify the color"
-msgstr "Malfermu dialogon por difini la koloron"
+#: terminal/terminal-preferences-dialog.c:1244
+msgid "_Cursor color:"
+msgstr "_Koloro de kursoro:"
 
-#: ../terminal/terminal-preferences.glade.h:89
-msgid "Choose text color"
-msgstr ""
-
-#: ../terminal/terminal-preferences.glade.h:90
-msgid "Choose cursor color"
-msgstr ""
-
-#: ../terminal/terminal-preferences.glade.h:91
-msgid "Choose tab activity color"
-msgstr ""
-
-#: ../terminal/terminal-preferences.glade.h:92
-msgid "General"
-msgstr "Ĝenerala"
-
-#: ../terminal/terminal-preferences.glade.h:93
-msgid "Text _selection color:"
-msgstr ""
-
-#: ../terminal/terminal-preferences.glade.h:94
+#: terminal/terminal-preferences-dialog.c:1248
+#: terminal/terminal-preferences-dialog.c:1282
 msgid ""
-"Enable this option to set a custom background color for the selection. If "
+"Enable this option to set custom text and background colors for cursor. If "
 "disabled the background and text colors will be reversed."
-msgstr ""
+msgstr "Ŝaltu ĉi tiun opcion por agordi proprajn kolorojn de teksto kaj fono por la kursoro. Se malŝaltita, la koloroj de fono kaj teksto estos inversigitaj."
 
-#: ../terminal/terminal-preferences.glade.h:95
-msgid "Choose text selection background color"
-msgstr ""
+#: terminal/terminal-preferences-dialog.c:1278
+msgid "_Text selection color:"
+msgstr "Koloro de elektita _teksto:"
 
-#: ../terminal/terminal-preferences.glade.h:96
-msgid "B_old text color:"
-msgstr ""
+#: terminal/terminal-preferences-dialog.c:1312
+msgid "_Bold selection color:"
+msgstr "Koloro de _grasa teksto:"
 
-#: ../terminal/terminal-preferences.glade.h:97
+#: terminal/terminal-preferences-dialog.c:1316
 msgid ""
 "Enable this option to set a custom bold color. If disabled the text color "
 "will be used."
-msgstr ""
+msgstr "Ŝaltu ĉi tiun opcion por agordi propran koloron de grasa teksto. Se malŝaltita, la koloro de teksto estos uzata."
 
-#: ../terminal/terminal-preferences.glade.h:98
-msgid "Choose bold font color"
-msgstr ""
-
-#: ../terminal/terminal-preferences.glade.h:99
-msgid "Custom Colors"
-msgstr ""
-
-#: ../terminal/terminal-preferences.glade.h:100
-msgid "Black"
-msgstr "Nigra"
-
-#: ../terminal/terminal-preferences.glade.h:101
-msgid "Red"
-msgstr "Ruĝa"
-
-#: ../terminal/terminal-preferences.glade.h:102
-msgid "Yellow"
-msgstr "Flava"
-
-#: ../terminal/terminal-preferences.glade.h:103
-msgid "Dark Gray"
-msgstr ""
-
-#: ../terminal/terminal-preferences.glade.h:104
-msgid "Light Red"
-msgstr "Helruĝa"
-
-#: ../terminal/terminal-preferences.glade.h:105
-msgid "Light Green"
-msgstr "Helverda"
-
-#: ../terminal/terminal-preferences.glade.h:106
-msgid "Green"
-msgstr "Verda"
-
-#: ../terminal/terminal-preferences.glade.h:107
-msgid "Brown / Yellow"
-msgstr ""
-
-#: ../terminal/terminal-preferences.glade.h:108
-msgid "Blue"
-msgstr "Blua"
-
-#: ../terminal/terminal-preferences.glade.h:109
-msgid "Light Blue"
-msgstr "Helblua"
-
-#: ../terminal/terminal-preferences.glade.h:110
-msgid "Light Magenta"
-msgstr ""
-
-#: ../terminal/terminal-preferences.glade.h:111
-msgid "Magenta"
-msgstr ""
-
-#: ../terminal/terminal-preferences.glade.h:112
-msgid "Cyan"
-msgstr ""
-
-#: ../terminal/terminal-preferences.glade.h:113
-msgid "Light Cyan"
-msgstr ""
-
-#: ../terminal/terminal-preferences.glade.h:114
-msgid "White"
-msgstr "Blanka"
-
-#: ../terminal/terminal-preferences.glade.h:115
-msgid "Light Gray"
-msgstr "Helgriza"
-
-#: ../terminal/terminal-preferences.glade.h:116
+#. section: Palette
+#: terminal/terminal-preferences-dialog.c:1333
 msgid "Palette"
-msgstr ""
+msgstr "Paletro"
 
-#: ../terminal/terminal-preferences.glade.h:117
-msgid "Presets"
-msgstr ""
+#: terminal/terminal-preferences-dialog.c:1356
+msgid "_Show bold text in bright colors:"
+msgstr "_Montri grasan tekston en helaj koloroj:"
 
-#: ../terminal/terminal-preferences.glade.h:118
-msgid "_Colors"
-msgstr "_Koloroj"
-
-#: ../terminal/terminal-preferences.glade.h:119
-msgid "_Backspace key generates:"
-msgstr "_Retropaŝoklavo generacias:"
-
-#: ../terminal/terminal-preferences.glade.h:120
-msgid "_Delete key generates:"
-msgstr "_Viŝklavo generacias:"
-
-#: ../terminal/terminal-preferences.glade.h:121
-msgid "Emulation s_etting:"
-msgstr ""
-
-#: ../terminal/terminal-preferences.glade.h:122
-msgid "_Reset compatibility options to defaults"
-msgstr ""
-
-#: ../terminal/terminal-preferences.glade.h:123
+#: terminal/terminal-preferences-dialog.c:1360
 msgid ""
-"These options may cause some applications to behave\n"
-"incorrectly. They are only here to allow you to work around\n"
-"certain applications and operating systems that expect\n"
-"different terminal behavior."
-msgstr ""
+"Enable this option to allow escape sequences such as '\\e[1;35m' to switch "
+"text bright colors in addition to bold. If disabled, text color will remain "
+"intact."
+msgstr "Ŝaltu ĉi tiun opcion por permesi, ke eskapaj sekvencoj kiel '\\e[1;35m' krom grasigo ankaŭ ŝaltu helajn kolorojn de teksto. Se malŝaltita, la koloro de teksto restos senŝanĝa."
 
-#: ../terminal/terminal-preferences.glade.h:127
+#. section: Presets
+#: terminal/terminal-preferences-dialog.c:1366
+msgid "Presets"
+msgstr "Antaŭagordoj"
+
+#. * Compatibility
+#: terminal/terminal-preferences-dialog.c:1382
+#: terminal/terminal-preferences-dialog.c:1388
 msgid "Compatibility"
 msgstr "Kongrueco"
 
-#: ../terminal/terminal-preferences.glade.h:128
-msgid "Co_mpatibility"
-msgstr "Ko_ngrueco"
-
-#: ../terminal/terminal-preferences.glade.h:129
+#: terminal/terminal-preferences-dialog.c:1393
 msgid ""
-"Consider the following characters part of a _word\n"
-"when double clicking:"
-msgstr ""
+"These options may cause some applications to behave incorrectly. They are "
+"only here to allow you to work around certain applications and operating "
+"systems that expect different terminal behavior."
+msgstr "Ĉi tiuj opcioj povas kaŭzi malĝustan konduton de kelkaj aplikaĵoj. Ili ekzistas nur por ebligi al vi ĉirkaŭiri problemojn de certaj aplikaĵoj kaj operaciumoj, kiuj atendas alian terminalan konduton."
 
-#: ../terminal/terminal-preferences.glade.h:131
-msgid "Rese_t double click options to defaults"
-msgstr ""
+#: terminal/terminal-preferences-dialog.c:1408
+msgid "Backspace key generates:"
+msgstr "La retropaŝa klavo generas:"
 
-#: ../terminal/terminal-preferences.glade.h:132
+#: terminal/terminal-preferences-dialog.c:1414
+#: terminal/terminal-preferences-dialog.c:1437
+msgid "Auto-detect"
+msgstr "Aŭtomate detekti"
+
+#: terminal/terminal-preferences-dialog.c:1415
+#: terminal/terminal-preferences-dialog.c:1438
+msgid "ASCII Del"
+msgstr "ASCII Del"
+
+#: terminal/terminal-preferences-dialog.c:1416
+#: terminal/terminal-preferences-dialog.c:1439
+msgid "Escape sequence"
+msgstr "Eskapa sekvenco"
+
+#: terminal/terminal-preferences-dialog.c:1417
+#: terminal/terminal-preferences-dialog.c:1440
+msgid "Control-H"
+msgstr "Control-H"
+
+#: terminal/terminal-preferences-dialog.c:1418
+#: terminal/terminal-preferences-dialog.c:1441
+msgid "Erase TTY"
+msgstr "Erase TTY"
+
+#: terminal/terminal-preferences-dialog.c:1431
+msgid "Delete key generates:"
+msgstr "La foriga klavo generas:"
+
+#: terminal/terminal-preferences-dialog.c:1454
+msgid "Shift-Enter generates:"
+msgstr "Majuskliga-Enigklavo generas:"
+
+#: terminal/terminal-preferences-dialog.c:1460
+msgid "No special treatment"
+msgstr "Neniu speciala traktado"
+
+#: terminal/terminal-preferences-dialog.c:1462
+msgid "LF (Control-J)"
+msgstr "LF (Control-J)"
+
+#: terminal/terminal-preferences-dialog.c:1466
+msgid ""
+"CSI u sends a distinct Shift-Enter key sequence. LF sends the same character"
+" as Control-J. The application determines whether this inserts a newline or "
+"submits input."
+msgstr "CSI u sendas apartan klavsekvencon por Majuskliga-Enigklavo. LF sendas la saman signon kiel Control-J. La aplikaĵo difinas, ĉu tio enmetas novan linion aŭ sendas la enigon."
+
+#: terminal/terminal-preferences-dialog.c:1477
+msgid "Ambiguous-width characters:"
+msgstr "Signoj kun ambigua larĝo:"
+
+#: terminal/terminal-preferences-dialog.c:1483
+msgid "Narrow"
+msgstr "Mallarĝa"
+
+#: terminal/terminal-preferences-dialog.c:1484
+msgid "Wide"
+msgstr "Larĝa"
+
+#: terminal/terminal-preferences-dialog.c:1498
+msgid "Reset compatibility options to defaults"
+msgstr "Restarigi opciojn de kongrueco al defaŭltoj"
+
+#. * Advanced
+#: terminal/terminal-preferences-dialog.c:1509
+msgid "Advanced"
+msgstr "Altnivela"
+
+#. section: Double Click
+#: terminal/terminal-preferences-dialog.c:1517
 msgid "Double Click"
-msgstr ""
+msgstr "Duobla alklako"
 
-#: ../terminal/terminal-preferences.glade.h:133
-msgid "Default character e_ncoding:"
-msgstr ""
+#: terminal/terminal-preferences-dialog.c:1519
+msgid "Consider the following characters part of a word when double clicking:"
+msgstr "Konsideri la sekvajn signojn parto de vorto ĉe duobla alklako:"
 
-#: ../terminal/terminal-preferences.glade.h:134
+#. section: Encoding
+#: terminal/terminal-preferences-dialog.c:1543
 msgid "Encoding"
-msgstr ""
+msgstr "Kodoprezento"
 
-#: ../terminal/terminal-preferences.glade.h:135
-msgid "Disable all me_nu access keys (such as Alt+f)"
-msgstr "Malebligu ĉiujn me_nuajn alirklavoj (kiel Alt+f)"
+#: terminal/terminal-preferences-dialog.c:1545
+msgid "Default character encoding"
+msgstr "Defaŭlta kodoprezento de signoj"
 
-#: ../terminal/terminal-preferences.glade.h:136
-msgid "Disable m_enu shortcut keys (F10 by default)"
-msgstr ""
+#. section: Shortcuts
+#. * Shortcuts
+#: terminal/terminal-preferences-dialog.c:1569
+#: terminal/terminal-preferences-dialog.c:1698
+msgid "Shortcuts"
+msgstr "Fulmoklavoj"
 
-#: ../terminal/terminal-preferences.glade.h:137
-msgid "Menubar Access"
-msgstr ""
+#: terminal/terminal-preferences-dialog.c:1571
+msgid "_Disable all menu access keys (such as Alt + f)"
+msgstr "_Malŝalti ĉiujn alirklavojn de menuoj (ekzemple Alt + f)"
 
-#: ../terminal/terminal-preferences.glade.h:138
-msgid "Ad_vanced"
-msgstr ""
+#: terminal/terminal-preferences-dialog.c:1581
+msgid "_Disable menu shortcut key (F10 by default)"
+msgstr "Malŝalti la m_enuan fulmoklavon (defaŭlte F10)"
 
-#: ../xfce4-terminal.desktop.in.h:2
+#. section: Misc
+#: terminal/terminal-preferences-dialog.c:1590
+msgid "Misc"
+msgstr "Diversaj"
+
+#: terminal/terminal-preferences-dialog.c:1592
+msgid "_Use middle mouse click to close tabs"
+msgstr "_Uzi mezan musklakon por fermi langetojn"
+
+#: terminal/terminal-preferences-dialog.c:1602
+msgid "Underline urls on mouseover"
+msgstr "Substreki URL-ojn sub la musmontrilo"
+
+#: terminal/terminal-preferences-dialog.c:1612
+msgid "_Use middle mouse click to open urls"
+msgstr "U_zi mezan musklakon por malfermi URL-ojn"
+
+#: terminal/terminal-preferences-dialog.c:1624
+msgid "Enable OSC 8 Hyperlinks"
+msgstr "Ŝalti OSC 8-hiperligilojn"
+
+#: terminal/terminal-preferences-dialog.c:1625
+msgid ""
+"These are the links displayed when you run the 'ls --hyperlink' command, or "
+"by any other means using the OSC 8 escape sequence."
+msgstr "Tio estas la ligiloj montrataj, kiam oni lanĉas la komandon 'ls --hyperlink' aŭ iel alie uzas la eskapan sekvencon OSC 8."
+
+#: terminal/terminal-preferences-dialog.c:1635
+msgid "_Auto-hide mouse pointer"
+msgstr "_Aŭtomate kaŝi la musmontrilon"
+
+#: terminal/terminal-preferences-dialog.c:1645
+msgid "_Open new tab to the right of the active tab"
+msgstr "Mal_fermi novan langeton dekstre de la aktiva langeto"
+
+#: terminal/terminal-preferences-dialog.c:1655
+msgid "_Audible bell"
+msgstr "_Aŭdebla sonorilo"
+
+#: terminal/terminal-preferences-dialog.c:1665
+msgid "_Visual bell"
+msgstr "_Videbla sonorilo"
+
+#: terminal/terminal-preferences-dialog.c:1675
+msgid "Right click action:"
+msgstr "Ago de dekstra klako:"
+
+#: terminal/terminal-preferences-dialog.c:1681
+msgid "Context Menu"
+msgstr "Kunteksta menuo"
+
+#: terminal/terminal-preferences-dialog.c:1682
+msgid "Paste clipboard"
+msgstr "Alglui el la tondujo"
+
+#: terminal/terminal-preferences-dialog.c:1683
+msgid "Paste selection"
+msgstr "Alglui la elektaĵon"
+
+#: terminal/terminal-preferences-dialog.c:1708
+msgid "Window"
+msgstr "Fenestro"
+
+#: terminal/terminal-preferences-dialog.c:1710
+#: terminal/terminal-preferences.c:1228
+msgid "Terminal"
+msgstr "Terminalo"
+
+#. default item + separator
+#: terminal/terminal-preferences-dialog.c:2119
+msgid "Select Preset"
+msgstr "Elekti antaŭagordon"
+
+#: terminal/terminal-screen.c:276
+msgid "Do not disable dialog"
+msgstr "Ne malŝalti la dialogon"
+
+#: terminal/terminal-screen.c:277
+msgid "Disable for 5 minutes"
+msgstr "Malŝalti por 5 minutoj"
+
+#: terminal/terminal-screen.c:278
+msgid "Disable for 15 minutes"
+msgstr "Malŝalti por 15 minutoj"
+
+#: terminal/terminal-screen.c:279
+msgid "Disable until program restart"
+msgstr "Malŝalti ĝis restarto de la programo"
+
+#: terminal/terminal-screen.c:280
+msgid "Disable dialog (can be re-enabled in the Preferences)"
+msgstr "Malŝalti la dialogon (reŝaltebla en la Agordoj)"
+
+#: terminal/terminal-screen.c:534 terminal/terminal-screen.c:929
+#: terminal/terminal-screen.c:2491
+msgid "Untitled"
+msgstr "Sentitola"
+
+#: terminal/terminal-screen.c:782
+msgid "Empty custom command in the terminal preferences"
+msgstr "Malplena propra komando en la agordoj de la terminalo"
+
+#: terminal/terminal-screen.c:832
+msgid "Unable to determine your login shell."
+msgstr "Ne eblas determini vian salutan ŝelon."
+
+#: terminal/terminal-screen.c:1550
+msgid "_Relaunch"
+msgstr "_Relanĉi"
+
+#: terminal/terminal-screen.c:1556
+#, c-format
+msgid "The child process exited normally with status %d."
+msgstr "La ida procezo normale eliris kun la stato %d."
+
+#: terminal/terminal-screen.c:1558
+#, c-format
+msgid "The child process was aborted by signal %d."
+msgstr "La ida procezo estis ĉesigita de la signalo %d."
+
+#: terminal/terminal-screen.c:1560
+msgid "The child process was aborted."
+msgstr "La ida procezo estis ĉesigita."
+
+#: terminal/terminal-screen.c:1566 terminal/terminal-window.c:1545
+msgid "Do _not ask me again"
+msgstr "_Ne redemandu"
+
+#: terminal/terminal-screen.c:1910
+msgid "Warning: Potentially Unsafe Paste"
+msgstr "Averto: eble nesekura algluo"
+
+#: terminal/terminal-screen.c:1913
+msgid ""
+"Pasting this text to the terminal may be dangerous as it looks like some "
+"commands may be executed, potentially involving root access ('sudo')."
+msgstr "Alglui ĉi tiun tekston en la terminalon povas esti danĝere, ĉar ŝajnas, ke iuj komandoj povus esti plenumitaj, eble kun rajtoj de ĉefuzanto ('sudo')."
+
+#: terminal/terminal-screen.c:1916
+msgid ""
+"Pasting this text to the terminal may be dangerous as it looks like some "
+"commands may be executed."
+msgstr "Alglui ĉi tiun tekston en la terminalon povas esti danĝere, ĉar ŝajnas, ke iuj komandoj povus esti plenumitaj."
+
+#: terminal/terminal-screen.c:1928 terminal/terminal-window.c:1467
+#: terminal/terminal-window.c:3018
+msgid "_Cancel"
+msgstr "_Nuligi"
+
+#: terminal/terminal-screen.c:1931 terminal/terminal-window.c:522
+msgid "_Paste"
+msgstr "_Alglui"
+
+#: terminal/terminal-screen.c:2115 terminal/terminal-screen.c:2193
+msgid "Failed to execute child"
+msgstr "Malsukcesis lanĉi idan procezon"
+
+#: terminal/terminal-screen.c:2829
+msgid "Close this tab"
+msgstr "Fermu ĉi Langeton"
+
+#: terminal/terminal-search-dialog.c:107
+msgid "Find"
+msgstr "Trovi"
+
+#: terminal/terminal-search-dialog.c:118
+msgid "_Previous"
+msgstr "A_ntaŭa"
+
+#: terminal/terminal-search-dialog.c:123
+msgid "_Next"
+msgstr "_Sekva"
+
+#: terminal/terminal-search-dialog.c:140
+msgid "_Search for:"
+msgstr "_Serĉi:"
+
+#: terminal/terminal-search-dialog.c:154
+msgid "C_ase sensitive"
+msgstr "_Usklecodistinga"
+
+#: terminal/terminal-search-dialog.c:159
+msgid "Match as _regular expression"
+msgstr "Kongruigi kiel _regulan esprimon"
+
+#: terminal/terminal-search-dialog.c:164
+msgid "Match _entire word only"
+msgstr "Kongruigi nur _tutan vorton"
+
+#: terminal/terminal-search-dialog.c:169
+msgid "_Wrap around"
+msgstr "_Reiri al la komenco"
+
+#: terminal/terminal-search-dialog.c:178
+msgid "_Opacity:"
+msgstr "_Opakeco:"
+
+#: terminal/terminal-util.c:91
+msgid "Xfce Terminal Emulator"
+msgstr "Terminala imitilo de Xfce"
+
+#: terminal/terminal-util.c:97
+msgid "translator-credits"
+msgstr "Antono Vasiljev <antono.vasiljev@gmail.com>\nJarbas Araujo Jr <jarbasaraujojr@yahoo.com.br>\nRobin van der Vliet <info@robinvandervliet.com>\nSylvain Vedrenne <gnu_sylvain@xfce.org>"
+
+#: terminal/terminal-util.c:100
+msgid "Visit Xfce Terminal website"
+msgstr "Viziti la retejon de Xfce-terminalo"
+
+#: terminal/terminal-widget.c:184
+msgid "Scroll one line Up"
+msgstr "Rulumi unu linion supren"
+
+#: terminal/terminal-widget.c:194
+msgid "Scroll one line Down"
+msgstr "Rulumi unu linion malsupren"
+
+#: terminal/terminal-widget.c:204
+msgid "Scroll one Page Up"
+msgstr "Rulumi unu paĝon supren"
+
+#: terminal/terminal-widget.c:214
+msgid "Scroll one Page Down"
+msgstr "Rulumi unu paĝon malsupren"
+
+#: terminal/terminal-widget.c:491
+msgid "Copy Email Address"
+msgstr "Kopii retpoŝtadreson"
+
+#: terminal/terminal-widget.c:492
+msgid "Compose Email"
+msgstr "Krei retpoŝton"
+
+#: terminal/terminal-widget.c:496 terminal/terminal-widget.c:502
+msgid "Copy Link Address"
+msgstr "Kopii adreson de ligilo"
+
+#: terminal/terminal-widget.c:498 terminal/terminal-widget.c:503
+msgid "Open Link"
+msgstr "Malfermi ligilon"
+
+#. tell the user that we were unable to open the responsible application
+#: terminal/terminal-widget.c:940
+#, c-format
+msgid "Failed to open the URL '%s'"
+msgstr "Malsukcesis malfermi la URL '%s'"
+
+#: terminal/terminal-window-dropdown.c:510
+msgid "Keep window open when it loses focus"
+msgstr "Teni la fenestron malfermita, kiam ĝi perdas la fokuson"
+
+#: terminal/terminal-window-dropdown.c:661
+msgid "Drop-down Terminal"
+msgstr "Falmenua terminalo"
+
+#: terminal/terminal-window-dropdown.c:662
+msgid "Toggle Drop-down Terminal"
+msgstr "Baskuligi la falmenuan terminalon"
+
+#: terminal/terminal-window.c:402
+msgid "_File"
+msgstr "_Dosiero"
+
+#: terminal/terminal-window.c:412
+msgid "Open _Tab"
+msgstr "Malfermi _langeton"
+
+#: terminal/terminal-window.c:413
+msgid "Open a new terminal tab"
+msgstr "Malfermi novan terminalan langeton"
+
+#: terminal/terminal-window.c:422
+msgid "Open T_erminal"
+msgstr "Malfermi t_erminalon"
+
+#: terminal/terminal-window.c:423
+msgid "Open a new terminal window"
+msgstr "Malfermi novan terminalan fenestron"
+
+#: terminal/terminal-window.c:432
+msgid "_Open File Manager Here"
+msgstr "Malfermi la d_osieradministrilon ĉi tie"
+
+#: terminal/terminal-window.c:433
+msgid "Open the current directory"
+msgstr "Malfermi la nunan dosierujon"
+
+#: terminal/terminal-window.c:442
+msgid "_Undo Close Tab"
+msgstr "Malfari ferm_on de langeto"
+
+#: terminal/terminal-window.c:452
+msgid "_Detach Tab"
+msgstr "_Separu Langeton"
+
+#: terminal/terminal-window.c:462 terminal/terminal-window.c:1509
+msgid "Close T_ab"
+msgstr "Fermi l_angeton"
+
+#: terminal/terminal-window.c:472
+msgid "Close Other Ta_bs"
+msgstr "Fermi la aliajn lan_getojn"
+
+#: terminal/terminal-window.c:482 terminal/terminal-window.c:1516
+msgid "Close _Window"
+msgstr "Fermi _fenestron"
+
+#: terminal/terminal-window.c:492
+msgid "_Edit"
+msgstr "_Redakti"
+
+#: terminal/terminal-window.c:502
+msgid "_Copy"
+msgstr "_Kopii"
+
+#: terminal/terminal-window.c:503
+msgid "Copy to clipboard"
+msgstr "Kopii al la tondujo"
+
+#: terminal/terminal-window.c:512
+msgid "Copy as _HTML"
+msgstr "Kopii kiel _HTML"
+
+#: terminal/terminal-window.c:513
+msgid "Copy to clipboard as HTML"
+msgstr "Kopii al la tondujo kiel HTML"
+
+#: terminal/terminal-window.c:523
+msgid "Paste from clipboard"
+msgstr "Alglui el la tondujo"
+
+#: terminal/terminal-window.c:532
+msgid "_Paste Alt"
+msgstr "_Alglui (alternativo)"
+
+#: terminal/terminal-window.c:542
+msgid "Paste _Selection"
+msgstr "Alglui la _elektaĵon"
+
+#: terminal/terminal-window.c:552
+msgid "Paste _Selection Alt"
+msgstr "Alglui la _elektaĵon (alternativo)"
+
+#: terminal/terminal-window.c:562
+msgid "Select _All"
+msgstr "_Elekti ĉion"
+
+#: terminal/terminal-window.c:572
+msgid "Copy _Input To All Tabs..."
+msgstr "Kopii en_igon al ĉiuj langetoj..."
+
+#: terminal/terminal-window.c:582
+msgid "Pr_eferences..."
+msgstr "Pr_eferoj..."
+
+#: terminal/terminal-window.c:583
+msgid "Open the preferences dialog"
+msgstr "Malfermi la agordan dialogon"
+
+#: terminal/terminal-window.c:592
+msgid "_View"
+msgstr "_Vido"
+
+#: terminal/terminal-window.c:602
+msgid "Zoom _In"
+msgstr "_Zomi"
+
+#: terminal/terminal-window.c:603
+msgid "Zoom in with larger font"
+msgstr "Zomi per pli granda tiparo"
+
+#: terminal/terminal-window.c:612
+msgid "Zoom In Alt"
+msgstr "Zomi (alternativo)"
+
+#: terminal/terminal-window.c:622
+msgid "Zoom _Out"
+msgstr "Mal_zomi"
+
+#: terminal/terminal-window.c:623
+msgid "Zoom out with smaller font"
+msgstr "Malzomi per pli malgranda tiparo"
+
+#: terminal/terminal-window.c:632
+msgid "Zoom Out Alt"
+msgstr "Malzomi (alternativo)"
+
+#: terminal/terminal-window.c:642
+msgid "_Normal Size"
+msgstr "_Normala grando"
+
+#: terminal/terminal-window.c:643
+msgid "Zoom to default size"
+msgstr "Zomi al la defaŭlta grando"
+
+#: terminal/terminal-window.c:652
+msgid "_Normal Size Alt"
+msgstr "_Normala grando (alternativo)"
+
+#: terminal/terminal-window.c:662
+msgid "_Terminal"
+msgstr "_Terminalo"
+
+#: terminal/terminal-window.c:672
+msgid "_Set Title..."
+msgstr "_Agordi titolon..."
+
+#: terminal/terminal-window.c:682
+msgid "Set Title Co_lor..."
+msgstr "Agordi ko_loron de titolo..."
+
+#: terminal/terminal-window.c:692
+msgid "_Find..."
+msgstr "_Trovi…"
+
+#: terminal/terminal-window.c:693
+msgid "Search terminal contents"
+msgstr "Serĉi en la enhavo de la terminalo"
+
+#: terminal/terminal-window.c:702
+msgid "Find Ne_xt"
+msgstr "Trovi _sekvan"
+
+#: terminal/terminal-window.c:712
+msgid "Find Pre_vious"
+msgstr "Trovi _antaŭan"
+
+#: terminal/terminal-window.c:722
+msgid "Sa_ve Contents..."
+msgstr "Konser_vi la enhavon..."
+
+#: terminal/terminal-window.c:732 terminal/terminal-window.c:2882
+msgid "_Reset"
+msgstr "_Restarigi"
+
+#: terminal/terminal-window.c:742
+msgid "_Clear Scrollback and Reset"
+msgstr "_Viŝi rulumhistorion kaj restarigi"
+
+#: terminal/terminal-window.c:752
+msgid "T_abs"
+msgstr "_Langetoj"
+
+#: terminal/terminal-window.c:762
+msgid "_Previous Tab"
+msgstr "A_ntaŭan Langeton"
+
+#: terminal/terminal-window.c:763
+msgid "Switch to previous tab"
+msgstr "Iri al la antaŭa langeto"
+
+#: terminal/terminal-window.c:772
+msgid "_Next Tab"
+msgstr "_Proksiman langeton"
+
+#: terminal/terminal-window.c:773
+msgid "Switch to next tab"
+msgstr "Iri al la sekva langeto"
+
+#: terminal/terminal-window.c:782
+msgid "Last _Active Tab"
+msgstr "_Laste aktiva langeto"
+
+#: terminal/terminal-window.c:783
+msgid "Switch to last active tab"
+msgstr "Iri al la laste aktiva langeto"
+
+#: terminal/terminal-window.c:792
+msgid "Move Tab _Left"
+msgstr "Movi langeton _maldekstren"
+
+#: terminal/terminal-window.c:802
+msgid "Move Tab _Right"
+msgstr "Movi langeton _dekstren"
+
+#: terminal/terminal-window.c:822
+msgid "_Contents"
+msgstr "_Enhavo"
+
+#: terminal/terminal-window.c:823
+msgid "Display help contents"
+msgstr "Montri la enhavon de la helpo"
+
+#: terminal/terminal-window.c:832
+msgid "_About"
+msgstr "_Pri"
+
+#: terminal/terminal-window.c:842
+msgid "_Zoom"
+msgstr "_Zomo"
+
+#: terminal/terminal-window.c:852
+msgid "Show Menubar Temporarily"
+msgstr "Provizore montri la menubreton"
+
+#: terminal/terminal-window.c:862
+msgid "Show _Menubar"
+msgstr "Montri _menubreton"
+
+#: terminal/terminal-window.c:863
+msgid "Show/hide the menubar"
+msgstr "Montri/kaŝi la menubreton"
+
+#: terminal/terminal-window.c:872
+msgid "Show _Toolbar"
+msgstr "Montri _ilobreton"
+
+#: terminal/terminal-window.c:873
+msgid "Show/hide the toolbar"
+msgstr "Montri/kaŝi la ilobreton"
+
+#: terminal/terminal-window.c:882
+msgid "Show Window _Borders"
+msgstr "Montri _bordojn de fenestro"
+
+#: terminal/terminal-window.c:883
+msgid "Show/hide the window decorations"
+msgstr "Montri/kaŝi la fenestrajn ornamaĵojn"
+
+#: terminal/terminal-window.c:892
+msgid "_Fullscreen"
+msgstr "_Tutekrana"
+
+#: terminal/terminal-window.c:893
+msgid "Toggle fullscreen mode"
+msgstr "Baskuligi tutekranan reĝimon"
+
+#: terminal/terminal-window.c:902
+msgid "_Read-Only"
+msgstr "Nu_rlega"
+
+#: terminal/terminal-window.c:903
+msgid "Toggle read-only mode"
+msgstr "Baskuligi la nurlegan reĝimon"
+
+#: terminal/terminal-window.c:912
+msgid "Scroll on _Output"
+msgstr "Rulumi ĉe _eligo"
+
+#: terminal/terminal-window.c:913
+msgid "Toggle scroll on output"
+msgstr "Baskuligi rulumadon ĉe eligo"
+
+#: terminal/terminal-window.c:923
+msgid "Go to Tab 1"
+msgstr "Iri al langeto 1"
+
+#: terminal/terminal-window.c:933
+msgid "Go to Tab 2"
+msgstr "Iri al langeto 2"
+
+#: terminal/terminal-window.c:943
+msgid "Go to Tab 3"
+msgstr "Iri al langeto 3"
+
+#: terminal/terminal-window.c:953
+msgid "Go to Tab 4"
+msgstr "Iri al langeto 4"
+
+#: terminal/terminal-window.c:963
+msgid "Go to Tab 5"
+msgstr "Iri al langeto 5"
+
+#: terminal/terminal-window.c:973
+msgid "Go to Tab 6"
+msgstr "Iri al langeto 6"
+
+#: terminal/terminal-window.c:983
+msgid "Go to Tab 7"
+msgstr "Iri al langeto 7"
+
+#: terminal/terminal-window.c:993
+msgid "Go to Tab 8"
+msgstr "Iri al langeto 8"
+
+#: terminal/terminal-window.c:1003
+msgid "Go to Tab 9"
+msgstr "Iri al langeto 9"
+
+#. create encoding action
+#: terminal/terminal-window.c:1197
+msgid "Set _Encoding"
+msgstr "Agordi _kodoprezenton"
+
+#: terminal/terminal-window.c:1465
+msgid "Warning"
+msgstr "Averto"
+
+#. and process running
+#: terminal/terminal-window.c:1476
+msgid ""
+"There are still processes running in some tabs.\n"
+"Closing this window will kill all of them."
+msgstr "En kelkaj langetoj ankoraŭ rulas procezoj.\nFermo de ĉi tiu fenestro mortigos ilin ĉiujn."
+
+#. and no process running
+#: terminal/terminal-window.c:1482
+#, c-format
+msgid ""
+"This window has %d tabs open. Closing this window\n"
+"will also close all its tabs."
+msgstr "Ĉi tiu fenestro havas %d malfermitajn langetojn. Fermo de ĉi tiu fenestro\nankaŭ fermos ĉiujn ĝiajn langetojn."
+
+#: terminal/terminal-window.c:1487
+msgid "Close all tabs?"
+msgstr "Ĉu fermi ĉiujn langetojn?"
+
+#. closing a tab, and process running
+#: terminal/terminal-window.c:1494
+msgid ""
+"There is still a process running.\n"
+"Closing this tab will kill it."
+msgstr "Ankoraŭ rulas procezo.\nFermo de ĉi tiu langeto mortigos ĝin."
+
+#: terminal/terminal-window.c:1496
+msgid "Close tab?"
+msgstr "Ĉu fermi la langeton?"
+
+#. closing a single tab window, and process running
+#: terminal/terminal-window.c:1501
+msgid ""
+"There is still a process running.\n"
+"Closing this window will kill it."
+msgstr "Ankoraŭ rulas procezo.\nFermo de ĉi tiu fenestro mortigos ĝin."
+
+#: terminal/terminal-window.c:1503
+msgid "Close window?"
+msgstr "Ĉu fermi la fenestron?"
+
+#: terminal/terminal-window.c:2258
+msgid "Failed to open directory"
+msgstr "Malsukcesis malfermi la dosierujon"
+
+#: terminal/terminal-window.c:2460
+msgid "Copy _Input:"
+msgstr "Kopii en_igon:"
+
+#: terminal/terminal-window.c:2464
+msgid "Enter the text to be copied to all tabs"
+msgstr "Enigu la tekston kopiotan al ĉiuj langetoj"
+
+#: terminal/terminal-window.c:2472
+msgid "Copy input"
+msgstr "Kopii enigon"
+
+#: terminal/terminal-window.c:2833
+msgid "_Title:"
+msgstr "_Titolo:"
+
+#: terminal/terminal-window.c:2837
+msgid "Enter the title for the current terminal tab"
+msgstr "Enigu la titolon por la nuna terminala langeto"
+
+#: terminal/terminal-window.c:2852
+msgid "Help"
+msgstr "Helpo"
+
+#: terminal/terminal-window.c:2858
+msgid "Close"
+msgstr "Fermi"
+
+#: terminal/terminal-window.c:2881
+msgid "Choose title color"
+msgstr "Elekti koloron de titolo"
+
+#: terminal/terminal-window.c:2976
+msgid "Failed to create the regular expression"
+msgstr "Malsukcesis krei la regulan esprimon"
+
+#: terminal/terminal-window.c:3016
+msgid "Save contents..."
+msgstr "Konservi la enhavon..."
+
+#: terminal/terminal-window.c:3019
+msgid "_Save"
+msgstr "_Konservi"
+
+#: terminal/terminal-window.c:3057
+msgid "Failed to save terminal contents"
+msgstr "Malsukcesis konservi la enhavon de la terminalo"
+
+#: terminal/terminal-window.c:3831
+msgid "Send Signal"
+msgstr "Sendi signalon"
+
+#: terminal/terminal-window.c:3849
+msgid "Zoom"
+msgstr "Zomo"
+
+#: terminal/terminal-window.c:3861
+msgid "Copy"
+msgstr "Kopii"
+
+#: terminal/terminal-window.c:3872
+msgid "Paste"
+msgstr "Alglui"
+
+#: terminal/terminal-window.c:3883
+msgid "View Options"
+msgstr "Vidaj opcioj"
+
+#: xfce4-terminal.desktop.in:5 xfce4-terminal.desktop.in:6
 msgid "Terminal Emulator"
-msgstr "Terminala Simulilo"
+msgstr "Terminala imitilo"
+
+#: xfce4-terminal.desktop.in:7
+msgid "terminal;command line;prompt;cli;cmd;xterm;bash;shell;dos;"
+msgstr "terminalo;komandlinio;komandinvito;cli;cmd;xterm;bash;ŝelo;dos;"
+
+#: xfce4-terminal-settings.desktop.in:4
+msgid "Xfce Terminal Settings"
+msgstr "Agordoj de Xfce-terminalo"
+
+#: xfce4-terminal-settings.desktop.in:5
+msgid "Configure Xfce Terminal"
+msgstr "Agordi la Xfce-terminalon"
+
+#: xfce4-terminal-settings.desktop.in:6
+msgid "terminal;settings;preferences;configuration;configure;"
+msgstr "terminalo;agordoj;preferoj;agordo;agordi;"
