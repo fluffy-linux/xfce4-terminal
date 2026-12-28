@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Xfce Apps\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
-"POT-Creation-Date: 2026-10-25 01:01+0200\n"
+"POT-Creation-Date: 2026-11-11 00:57+0100\n"
 "PO-Revision-Date: 2013-07-03 18:42+0000\n"
 "Last-Translator: Dejweed, 2024,2026\n"
 "Language-Team: Slovenian (http://app.transifex.com/xfce/xfce-apps/language/sl/)\n"
@@ -289,7 +289,7 @@ msgstr "Neujemanje zaslona"
 msgid ""
 "Option \"--default-display\" requires specifying the default X display as "
 "its parameter"
-msgstr "Možnost \"--default-display\" za parameter potrebnuje navedbo privzetega X zaslona"
+msgstr "Možnost \"--default-display\" za parameter potrebuje navedbo privzetega X zaslona"
 
 #: terminal/terminal-options.c:263
 msgid ""
@@ -482,7 +482,7 @@ msgstr "Namesto moje lupine zaženi ukaz po _meri"
 msgid ""
 "Select this option to force Terminal to run a custom command instead of your"
 " shell when you open new terminals"
-msgstr "Izberite to možnost, da se ob zagonu terminala namesto lupine zežane ukaz po meri"
+msgstr "Izberite to možnost, da se ob zagonu terminala namesto lupine zažene ukaz po meri"
 
 #: terminal/terminal-preferences-dialog.c:334
 msgid "Custom command:"
@@ -642,7 +642,7 @@ msgid ""
 "If enabled, the app shortcut for 'xfce4-terminal --drop-down', which "
 "normally opens and closes the window, will give it focus if the option to "
 "keep the window open is checked."
-msgstr "Če je omogočeno, bo bljižnica za 'xfce4-terminal --drop-down', ki ponavadi odpre ali zapre okno, tega fokusirala, če je označena tudi možnost, da okno ostane odprto."
+msgstr "Če je omogočeno, bo bližnjica za 'xfce4-terminal --drop-down', ki ponavadi odpre ali zapre okno, tega fokusirala, če je označena možnost, da naj okno ostane odprto."
 
 #: terminal/terminal-preferences-dialog.c:571
 msgid "_Always keep window above"
@@ -728,7 +728,7 @@ msgstr "Uporabi _sistemsko pisavo"
 
 #: terminal/terminal-preferences-dialog.c:783
 msgid "Enable this to use system-wide monospace font."
-msgstr "Vklopite to možnost, da na nivoju sistema izberete monospace pisavo."
+msgstr "Vklopite to možnost, da uporabite monospace pisavo sistema."
 
 #: terminal/terminal-preferences-dialog.c:803
 msgid "_Allow bold text"
@@ -738,7 +738,7 @@ msgstr "D_ovoli krepko besedilo"
 msgid ""
 "Enable this to allow applications running inside the terminal windows to use"
 " bold font."
-msgstr "Omogočite to možnost, da omogočite aplikacijam, ki se izvajajajo v oknu terminala, uporabo krepke pisave."
+msgstr "Omogočite to možnost, da aplikacijam, ki se izvajajo v oknu terminala, dovolite uporabo krepke pisave."
 
 #: terminal/terminal-preferences-dialog.c:814
 msgid "Text blinks:"
@@ -772,14 +772,14 @@ msgstr "Razmik celic:"
 
 #: terminal/terminal-preferences-dialog.c:852
 msgid "x width"
-msgstr "širina x"
+msgstr "x širina"
 
 #: terminal/terminal-preferences-dialog.c:865
 msgid "x height"
-msgstr "višina y"
+msgstr "x višina"
 
 #: terminal/terminal-preferences-dialog.c:870
-#: terminal/terminal-preferences-dialog.c:1512 terminal/terminal-window.c:2842
+#: terminal/terminal-preferences-dialog.c:1535 terminal/terminal-window.c:2842
 msgid "Reset"
 msgstr "Ponastavitev"
 
@@ -1005,7 +1005,7 @@ msgid ""
 "These options may cause some applications to behave incorrectly. They are "
 "only here to allow you to work around certain applications and operating "
 "systems that expect different terminal behavior."
-msgstr ""
+msgstr "Te nastavitve lahko povzročijo, da se nekatere aplikacije obnašajo nepravilno. Njihov namen je zgolj omogočiti vam, da se prilagodite določenim aplikacijam in operacijskim sistemom, ki pričakujejo drugačno delovanje terminala."
 
 #: terminal/terminal-preferences-dialog.c:1408
 msgid "Backspace key generates:"
@@ -1041,129 +1041,148 @@ msgid "Delete key generates:"
 msgstr "Tipka Del ustvari:"
 
 #: terminal/terminal-preferences-dialog.c:1454
+msgid "Shift-Enter generates:"
+msgstr "Shift-Enter ustvari:"
+
+#: terminal/terminal-preferences-dialog.c:1460
+msgid "No special treatment"
+msgstr "Brez posebne obravnave"
+
+#: terminal/terminal-preferences-dialog.c:1462
+msgid "LF (Control-J)"
+msgstr "LF (Krmilka-J)"
+
+#: terminal/terminal-preferences-dialog.c:1466
+msgid ""
+"CSI u sends a distinct Shift-Enter key sequence. LF sends the same character"
+" as Control-J. The application determines whether this inserts a newline or "
+"submits input."
+msgstr "CSI u pošlje posebno zaporedje tipk Shift-Enter. LF pošlje isti znak kot Krmilka-J. Program določi, ali se s tem vstavi nova vrstica ali se pošlje vnos."
+
+#: terminal/terminal-preferences-dialog.c:1477
 msgid "Ambiguous-width characters:"
 msgstr "Znaki z nestalno širino:"
 
-#: terminal/terminal-preferences-dialog.c:1460
+#: terminal/terminal-preferences-dialog.c:1483
 msgid "Narrow"
-msgstr "Ozko"
+msgstr "Ozki"
 
-#: terminal/terminal-preferences-dialog.c:1461
+#: terminal/terminal-preferences-dialog.c:1484
 msgid "Wide"
-msgstr "Široko"
+msgstr "Široki"
 
-#: terminal/terminal-preferences-dialog.c:1475
+#: terminal/terminal-preferences-dialog.c:1498
 msgid "Reset compatibility options to defaults"
-msgstr "Ponastavi nastavitve združlijvosti na privzete"
+msgstr "Ponastavi nastavitve združljivosti na privzete vrednosti"
 
 #. * Advanced
-#: terminal/terminal-preferences-dialog.c:1486
+#: terminal/terminal-preferences-dialog.c:1509
 msgid "Advanced"
 msgstr "Napredno"
 
 #. section: Double Click
-#: terminal/terminal-preferences-dialog.c:1494
+#: terminal/terminal-preferences-dialog.c:1517
 msgid "Double Click"
 msgstr "Dvoklik"
 
-#: terminal/terminal-preferences-dialog.c:1496
+#: terminal/terminal-preferences-dialog.c:1519
 msgid "Consider the following characters part of a word when double clicking:"
 msgstr "Ob dvojnem kliku obravnavaj naslednje znake kot del besede:"
 
 #. section: Encoding
-#: terminal/terminal-preferences-dialog.c:1520
+#: terminal/terminal-preferences-dialog.c:1543
 msgid "Encoding"
 msgstr "Kodiranje"
 
-#: terminal/terminal-preferences-dialog.c:1522
+#: terminal/terminal-preferences-dialog.c:1545
 msgid "Default character encoding"
 msgstr "Privzeto kodiranje znakov"
 
 #. section: Shortcuts
 #. * Shortcuts
-#: terminal/terminal-preferences-dialog.c:1546
-#: terminal/terminal-preferences-dialog.c:1675
+#: terminal/terminal-preferences-dialog.c:1569
+#: terminal/terminal-preferences-dialog.c:1698
 msgid "Shortcuts"
 msgstr "Bližnjice"
 
-#: terminal/terminal-preferences-dialog.c:1548
+#: terminal/terminal-preferences-dialog.c:1571
 msgid "_Disable all menu access keys (such as Alt + f)"
 msgstr "O_nemogoči vse tipke za dostop do menija (kot npr. Alt+F)"
 
-#: terminal/terminal-preferences-dialog.c:1558
+#: terminal/terminal-preferences-dialog.c:1581
 msgid "_Disable menu shortcut key (F10 by default)"
 msgstr "Onemogoči bližnjico do m_enija (privzeta je tipka F10)"
 
 #. section: Misc
-#: terminal/terminal-preferences-dialog.c:1567
+#: terminal/terminal-preferences-dialog.c:1590
 msgid "Misc"
 msgstr "Razno"
 
-#: terminal/terminal-preferences-dialog.c:1569
+#: terminal/terminal-preferences-dialog.c:1592
 msgid "_Use middle mouse click to close tabs"
 msgstr "Uporabi klik na srednji _miškin gumb za zapiranje zavihkov"
 
-#: terminal/terminal-preferences-dialog.c:1579
+#: terminal/terminal-preferences-dialog.c:1602
 msgid "Underline urls on mouseover"
 msgstr "Podčrtaj URL-je ob preletu z miško"
 
-#: terminal/terminal-preferences-dialog.c:1589
+#: terminal/terminal-preferences-dialog.c:1612
 msgid "_Use middle mouse click to open urls"
 msgstr "_Uporabi klik na srednji miškin gumb za odpiranje spletnih URL naslovov"
 
-#: terminal/terminal-preferences-dialog.c:1601
+#: terminal/terminal-preferences-dialog.c:1624
 msgid "Enable OSC 8 Hyperlinks"
 msgstr "Omogoči OSC 8 hiperpovezave"
 
-#: terminal/terminal-preferences-dialog.c:1602
+#: terminal/terminal-preferences-dialog.c:1625
 msgid ""
 "These are the links displayed when you run the 'ls --hyperlink' command, or "
 "by any other means using the OSC 8 escape sequence."
 msgstr "To so povezave, ki se prikažejo ob izvedbi ukaza 'ls --hyperlink' ali preko kakršnega koli drugega načina, ki uporablja OSC 8 ubežno zaporedje."
 
-#: terminal/terminal-preferences-dialog.c:1612
+#: terminal/terminal-preferences-dialog.c:1635
 msgid "_Auto-hide mouse pointer"
 msgstr "S_amodejno skrij kurzor miške"
 
-#: terminal/terminal-preferences-dialog.c:1622
+#: terminal/terminal-preferences-dialog.c:1645
 msgid "_Open new tab to the right of the active tab"
 msgstr "_Odpri nov zavihek desno od aktivnega zavihka"
 
-#: terminal/terminal-preferences-dialog.c:1632
+#: terminal/terminal-preferences-dialog.c:1655
 msgid "_Audible bell"
 msgstr "_Slišno opozorilo"
 
-#: terminal/terminal-preferences-dialog.c:1642
+#: terminal/terminal-preferences-dialog.c:1665
 msgid "_Visual bell"
 msgstr "_Vidno opozorilo"
 
-#: terminal/terminal-preferences-dialog.c:1652
+#: terminal/terminal-preferences-dialog.c:1675
 msgid "Right click action:"
 msgstr "Dejanje ob desnem kliku:"
 
-#: terminal/terminal-preferences-dialog.c:1658
+#: terminal/terminal-preferences-dialog.c:1681
 msgid "Context Menu"
 msgstr "Vsebinski meni"
 
-#: terminal/terminal-preferences-dialog.c:1659
+#: terminal/terminal-preferences-dialog.c:1682
 msgid "Paste clipboard"
 msgstr "Prilepi odložišče"
 
-#: terminal/terminal-preferences-dialog.c:1660
+#: terminal/terminal-preferences-dialog.c:1683
 msgid "Paste selection"
 msgstr "Prilepi izbor"
 
-#: terminal/terminal-preferences-dialog.c:1685
+#: terminal/terminal-preferences-dialog.c:1708
 msgid "Window"
 msgstr "Okno"
 
-#: terminal/terminal-preferences-dialog.c:1687
-#: terminal/terminal-preferences.c:1215
+#: terminal/terminal-preferences-dialog.c:1710
+#: terminal/terminal-preferences.c:1228
 msgid "Terminal"
 msgstr "Terminal"
 
 #. default item + separator
-#: terminal/terminal-preferences-dialog.c:2096
+#: terminal/terminal-preferences-dialog.c:2119
 msgid "Select Preset"
 msgstr "Izberi prednastavitev"
 
@@ -1336,7 +1355,7 @@ msgid "Open Link"
 msgstr "Odpri povezavo"
 
 #. tell the user that we were unable to open the responsible application
-#: terminal/terminal-widget.c:906
+#: terminal/terminal-widget.c:940
 #, c-format
 msgid "Failed to open the URL '%s'"
 msgstr "Odpiranje URL-ja '%s' ni uspelo"
@@ -1363,7 +1382,7 @@ msgstr "Odpri zavihek"
 
 #: terminal/terminal-window.c:413
 msgid "Open a new terminal tab"
-msgstr "Odpi nov zavihek terminala"
+msgstr "Odpri nov zavihek terminala"
 
 #: terminal/terminal-window.c:422
 msgid "Open T_erminal"
@@ -1729,7 +1748,7 @@ msgstr "Mape ni bilo mogoče odpreti"
 
 #: terminal/terminal-window.c:2460
 msgid "Copy _Input:"
-msgstr "Kop_iranje _vnosa:"
+msgstr "Kopiranje _vnosa:"
 
 #: terminal/terminal-window.c:2464
 msgid "Enter the text to be copied to all tabs"
